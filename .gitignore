@@ -1,9 +1,5 @@
-# DATASETS
-data/
-<<<<<<< HEAD
 # Datasets (too large for GitHub)
 data/
-outputs/
-=======
+
+# Virtual environments
 .venv/
->>>>>>> inventory-work
