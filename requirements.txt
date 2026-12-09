@@ -1,11 +1,13 @@
-
 torch
 torchvision
+ultralytics
+gradio
 numpy
 opencv-python
 pandas
+matplotlib
+scikit-learn
 PyYAML
+pillow
 ipykernel
 transformers
-torch
-pillow
