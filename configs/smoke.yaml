@@ -1,0 +1,7 @@
+model : yolov8n.pt
+imgsz: 640
+epochs: 1
+batch: 8
+fraction : 0.02
+device: cpu
+seed : 42

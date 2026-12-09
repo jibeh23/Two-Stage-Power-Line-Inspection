@@ -3,3 +3,8 @@ data/
 
 # Virtual environments
 .venv/
+
+*.pt
+outputs/runs/*/weights/
+outputs/runs/*/train_batch*.jpg
+outputs/runs/*/val_batch*.jpg
