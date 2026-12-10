@@ -1,0 +1,41 @@
+[info] Discovered assets/classes from disk:
+    glass_insulator: ['good', 'missing_cap']
+    lightning_rod_suspension: ['good', 'rust']
+    polymer_insulator_upper_shackle: ['corrosão', 'normal']
+    vari_grip: ['bird_nest', 'good', 'rust']
+    yoke_suspension: ['good', 'rust']
+[info] No validation split configured/found; holding out 15% of train for validation
+[warn] /content/data/defect_supervised/polymer-insulator-upper-shackle/val: ignoring class folders not in config: ['good', 'rust']
+[warn] /content/data/defect_supervised/polymer-insulator-upper-shackle/val: no folder for class 'corrosão'
+[warn] /content/data/defect_supervised/polymer-insulator-upper-shackle/val: no folder for class 'normal'
+
+=== Task: all_assets | 11 classes | train 4341 / val 767 / test 6353
+    glass_insulator/good                             587 train images
+    glass_insulator/missing_cap                      586 train images
+    lightning_rod_suspension/good                    296 train images
+    lightning_rod_suspension/rust                    264 train images
+    polymer_insulator_upper_shackle/corrosão         629 train images
+    polymer_insulator_upper_shackle/normal           631 train images
+    vari_grip/bird_nest                              298 train images
+    vari_grip/good                                   304 train images
+    vari_grip/rust                                   246 train images
+    yoke_suspension/good                             254 train images
+    yoke_suspension/rust                             246 train images
+[val] acc 0.9922 | bal_acc 0.9948 | macro_f1 0.9948
+[test] acc 0.9965 | bal_acc 0.9380 | macro_f1 0.9332
+
+Summary:
+{
+  "all_assets": {
+    "val": {
+      "accuracy": 0.9921773142112125,
+      "balanced_accuracy": 0.9948103698103697,
+      "macro_f1": 0.9948094438020493
+    },
+    "test": {
+      "accuracy": 0.996537069101212,
+      "balanced_accuracy": 0.9380272494259619,
+      "macro_f1": 0.9332486597666367
+    }
+  }
+}

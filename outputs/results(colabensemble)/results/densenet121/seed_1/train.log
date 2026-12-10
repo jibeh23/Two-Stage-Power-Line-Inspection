@@ -1,0 +1,183 @@
+[info] Discovered assets/classes from disk:
+    glass_insulator: ['good', 'missing_cap']
+    lightning_rod_suspension: ['good', 'rust']
+    polymer_insulator_upper_shackle: ['corrosão', 'normal']
+    vari_grip: ['bird_nest', 'good', 'rust']
+    yoke_suspension: ['good', 'rust']
+[info] No validation split configured/found; holding out 15% of train for validation
+[warn] /content/data/defect_supervised/polymer-insulator-upper-shackle/val: ignoring class folders not in config: ['good', 'rust']
+[warn] /content/data/defect_supervised/polymer-insulator-upper-shackle/val: no folder for class 'corrosão'
+[warn] /content/data/defect_supervised/polymer-insulator-upper-shackle/val: no folder for class 'normal'
+
+=== Task: all_assets | 11 classes | train 4341 / val 767 / test 6353
+    glass_insulator/good                             587 train images
+    glass_insulator/missing_cap                      586 train images
+    lightning_rod_suspension/good                    296 train images
+    lightning_rod_suspension/rust                    264 train images
+    polymer_insulator_upper_shackle/corrosão         629 train images
+    polymer_insulator_upper_shackle/normal           631 train images
+    vari_grip/bird_nest                              298 train images
+    vari_grip/good                                   304 train images
+    vari_grip/rust                                   246 train images
+    yoke_suspension/good                             254 train images
+    yoke_suspension/rust                             246 train images
+  epoch 1 step 20/135 loss 2.6197 lr 2.33e-05
+  epoch 1 step 40/135 loss 2.5643 lr 4.56e-05
+  epoch 1 step 60/135 loss 2.5167 lr 6.78e-05
+  epoch 1 step 80/135 loss 2.4581 lr 9.00e-05
+  epoch 1 step 100/135 loss 2.3897 lr 1.12e-04
+  epoch 1 step 120/135 loss 2.3165 lr 1.34e-04
+epoch   1 | train loss 2.2566 acc 0.287 | val loss 1.6653 acc 0.801 bal_acc 0.805 macro_f1 0.793 | 105s
+  epoch 2 step 20/135 loss 1.6276 lr 1.73e-04
+  epoch 2 step 40/135 loss 1.5122 lr 1.96e-04
+  epoch 2 step 60/135 loss 1.4110 lr 2.18e-04
+  epoch 2 step 80/135 loss 1.3287 lr 2.40e-04
+  epoch 2 step 100/135 loss 1.2536 lr 2.62e-04
+  epoch 2 step 120/135 loss 1.1926 lr 2.84e-04
+epoch   2 | train loss 1.1529 acc 0.847 | val loss 0.8205 acc 0.969 bal_acc 0.973 macro_f1 0.971 | 99s
+  epoch 3 step 20/135 loss 0.8041 lr 3.00e-04
+  epoch 3 step 40/135 loss 0.8060 lr 3.00e-04
+  epoch 3 step 60/135 loss 0.7917 lr 3.00e-04
+  epoch 3 step 80/135 loss 0.7782 lr 3.00e-04
+  epoch 3 step 100/135 loss 0.7707 lr 2.99e-04
+  epoch 3 step 120/135 loss 0.7621 lr 2.99e-04
+epoch   3 | train loss 0.7563 acc 0.956 | val loss 0.7371 acc 0.982 bal_acc 0.985 macro_f1 0.985 | 100s
+  epoch 4 step 20/135 loss 0.7121 lr 2.99e-04
+  epoch 4 step 40/135 loss 0.7178 lr 2.98e-04
+  epoch 4 step 60/135 loss 0.7001 lr 2.98e-04
+  epoch 4 step 80/135 loss 0.6903 lr 2.98e-04
+  epoch 4 step 100/135 loss 0.6876 lr 2.97e-04
+  epoch 4 step 120/135 loss 0.6847 lr 2.97e-04
+epoch   4 | train loss 0.6844 acc 0.979 | val loss 0.7112 acc 0.992 bal_acc 0.995 macro_f1 0.995 | 99s
+  epoch 5 step 20/135 loss 0.6591 lr 2.96e-04
+  epoch 5 step 40/135 loss 0.6586 lr 2.95e-04
+  epoch 5 step 60/135 loss 0.6596 lr 2.94e-04
+  epoch 5 step 80/135 loss 0.6644 lr 2.94e-04
+  epoch 5 step 100/135 loss 0.6632 lr 2.93e-04
+  epoch 5 step 120/135 loss 0.6623 lr 2.92e-04
+epoch   5 | train loss 0.6595 acc 0.983 | val loss 0.7011 acc 0.988 bal_acc 0.992 macro_f1 0.992 | 100s
+  epoch 6 step 20/135 loss 0.6498 lr 2.91e-04
+  epoch 6 step 40/135 loss 0.6496 lr 2.90e-04
+  epoch 6 step 60/135 loss 0.6520 lr 2.89e-04
+  epoch 6 step 80/135 loss 0.6428 lr 2.88e-04
+  epoch 6 step 100/135 loss 0.6401 lr 2.87e-04
+  epoch 6 step 120/135 loss 0.6430 lr 2.86e-04
+epoch   6 | train loss 0.6426 acc 0.988 | val loss 0.6944 acc 0.991 bal_acc 0.993 macro_f1 0.993 | 97s
+  epoch 7 step 20/135 loss 0.6522 lr 2.84e-04
+  epoch 7 step 40/135 loss 0.6505 lr 2.83e-04
+  epoch 7 step 60/135 loss 0.6452 lr 2.82e-04
+  epoch 7 step 80/135 loss 0.6430 lr 2.81e-04
+  epoch 7 step 100/135 loss 0.6406 lr 2.79e-04
+  epoch 7 step 120/135 loss 0.6341 lr 2.78e-04
+epoch   7 | train loss 0.6339 acc 0.991 | val loss 0.6874 acc 0.991 bal_acc 0.994 macro_f1 0.994 | 97s
+  epoch 8 step 20/135 loss 0.6207 lr 2.76e-04
+  epoch 8 step 40/135 loss 0.6302 lr 2.74e-04
+  epoch 8 step 60/135 loss 0.6296 lr 2.73e-04
+  epoch 8 step 80/135 loss 0.6267 lr 2.72e-04
+  epoch 8 step 100/135 loss 0.6286 lr 2.70e-04
+  epoch 8 step 120/135 loss 0.6296 lr 2.69e-04
+epoch   8 | train loss 0.6293 acc 0.992 | val loss 0.6884 acc 0.991 bal_acc 0.994 macro_f1 0.994 | 97s
+  epoch 9 step 20/135 loss 0.6240 lr 2.66e-04
+  epoch 9 step 40/135 loss 0.6284 lr 2.64e-04
+  epoch 9 step 60/135 loss 0.6319 lr 2.63e-04
+  epoch 9 step 80/135 loss 0.6274 lr 2.61e-04
+  epoch 9 step 100/135 loss 0.6259 lr 2.59e-04
+  epoch 9 step 120/135 loss 0.6235 lr 2.58e-04
+epoch   9 | train loss 0.6218 acc 0.994 | val loss 0.6822 acc 0.995 bal_acc 0.997 macro_f1 0.997 | 93s
+  epoch 10 step 20/135 loss 0.6149 lr 2.54e-04
+  epoch 10 step 40/135 loss 0.6183 lr 2.53e-04
+  epoch 10 step 60/135 loss 0.6170 lr 2.51e-04
+  epoch 10 step 80/135 loss 0.6156 lr 2.49e-04
+  epoch 10 step 100/135 loss 0.6148 lr 2.47e-04
+  epoch 10 step 120/135 loss 0.6159 lr 2.45e-04
+epoch  10 | train loss 0.6175 acc 0.995 | val loss 0.6819 acc 0.995 bal_acc 0.997 macro_f1 0.997 | 91s
+  epoch 11 step 20/135 loss 0.6086 lr 2.42e-04
+  epoch 11 step 40/135 loss 0.6072 lr 2.40e-04
+  epoch 11 step 60/135 loss 0.6114 lr 2.38e-04
+  epoch 11 step 80/135 loss 0.6135 lr 2.36e-04
+  epoch 11 step 100/135 loss 0.6089 lr 2.34e-04
+  epoch 11 step 120/135 loss 0.6098 lr 2.32e-04
+epoch  11 | train loss 0.6119 acc 0.997 | val loss 0.6778 acc 0.993 bal_acc 0.996 macro_f1 0.996 | 91s
+  epoch 12 step 20/135 loss 0.6267 lr 2.28e-04
+  epoch 12 step 40/135 loss 0.6147 lr 2.26e-04
+  epoch 12 step 60/135 loss 0.6174 lr 2.24e-04
+  epoch 12 step 80/135 loss 0.6134 lr 2.21e-04
+  epoch 12 step 100/135 loss 0.6102 lr 2.19e-04
+  epoch 12 step 120/135 loss 0.6105 lr 2.17e-04
+epoch  12 | train loss 0.6111 acc 0.995 | val loss 0.6764 acc 0.993 bal_acc 0.996 macro_f1 0.996 | 92s
+  epoch 13 step 20/135 loss 0.6043 lr 2.13e-04
+  epoch 13 step 40/135 loss 0.6013 lr 2.11e-04
+  epoch 13 step 60/135 loss 0.6019 lr 2.09e-04
+  epoch 13 step 80/135 loss 0.6056 lr 2.06e-04
+  epoch 13 step 100/135 loss 0.6063 lr 2.04e-04
+  epoch 13 step 120/135 loss 0.6060 lr 2.02e-04
+epoch  13 | train loss 0.6066 acc 0.997 | val loss 0.6760 acc 0.996 bal_acc 0.997 macro_f1 0.997 | 90s
+  epoch 14 step 20/135 loss 0.5941 lr 1.98e-04
+  epoch 14 step 40/135 loss 0.5999 lr 1.95e-04
+  epoch 14 step 60/135 loss 0.6038 lr 1.93e-04
+  epoch 14 step 80/135 loss 0.6013 lr 1.90e-04
+  epoch 14 step 100/135 loss 0.6028 lr 1.88e-04
+  epoch 14 step 120/135 loss 0.6043 lr 1.86e-04
+epoch  14 | train loss 0.6051 acc 0.998 | val loss 0.6791 acc 0.995 bal_acc 0.997 macro_f1 0.997 | 92s
+  epoch 15 step 20/135 loss 0.6172 lr 1.81e-04
+  epoch 15 step 40/135 loss 0.6120 lr 1.79e-04
+  epoch 15 step 60/135 loss 0.6120 lr 1.76e-04
+  epoch 15 step 80/135 loss 0.6091 lr 1.74e-04
+  epoch 15 step 100/135 loss 0.6066 lr 1.72e-04
+  epoch 15 step 120/135 loss 0.6033 lr 1.69e-04
+epoch  15 | train loss 0.6026 acc 0.998 | val loss 0.6767 acc 0.996 bal_acc 0.997 macro_f1 0.997 | 93s
+  epoch 16 step 20/135 loss 0.5988 lr 1.65e-04
+  epoch 16 step 40/135 loss 0.5982 lr 1.62e-04
+  epoch 16 step 60/135 loss 0.5998 lr 1.60e-04
+  epoch 16 step 80/135 loss 0.6011 lr 1.57e-04
+  epoch 16 step 100/135 loss 0.6004 lr 1.55e-04
+  epoch 16 step 120/135 loss 0.6010 lr 1.52e-04
+epoch  16 | train loss 0.6006 acc 0.998 | val loss 0.6744 acc 0.995 bal_acc 0.997 macro_f1 0.997 | 96s
+  epoch 17 step 20/135 loss 0.5968 lr 1.48e-04
+  epoch 17 step 40/135 loss 0.5968 lr 1.46e-04
+  epoch 17 step 60/135 loss 0.5970 lr 1.43e-04
+  epoch 17 step 80/135 loss 0.5970 lr 1.41e-04
+  epoch 17 step 100/135 loss 0.5958 lr 1.38e-04
+  epoch 17 step 120/135 loss 0.5973 lr 1.36e-04
+epoch  17 | train loss 0.5983 acc 1.000 | val loss 0.6753 acc 0.996 bal_acc 0.997 macro_f1 0.997 | 91s
+  epoch 18 step 20/135 loss 0.5922 lr 1.31e-04
+  epoch 18 step 40/135 loss 0.5896 lr 1.29e-04
+  epoch 18 step 60/135 loss 0.5932 lr 1.26e-04
+  epoch 18 step 80/135 loss 0.5976 lr 1.24e-04
+  epoch 18 step 100/135 loss 0.5991 lr 1.21e-04
+  epoch 18 step 120/135 loss 0.5984 lr 1.19e-04
+epoch  18 | train loss 0.5999 acc 0.999 | val loss 0.6737 acc 0.995 bal_acc 0.997 macro_f1 0.997 | 97s
+  epoch 19 step 20/135 loss 0.5985 lr 1.15e-04
+  epoch 19 step 40/135 loss 0.6038 lr 1.12e-04
+  epoch 19 step 60/135 loss 0.6008 lr 1.10e-04
+  epoch 19 step 80/135 loss 0.5995 lr 1.08e-04
+  epoch 19 step 100/135 loss 0.5998 lr 1.05e-04
+  epoch 19 step 120/135 loss 0.5993 lr 1.03e-04
+epoch  19 | train loss 0.5977 acc 1.000 | val loss 0.6717 acc 0.996 bal_acc 0.997 macro_f1 0.997 | 98s
+  epoch 20 step 20/135 loss 0.6189 lr 9.88e-05
+  epoch 20 step 40/135 loss 0.6129 lr 9.65e-05
+  epoch 20 step 60/135 loss 0.6022 lr 9.42e-05
+  epoch 20 step 80/135 loss 0.6008 lr 9.19e-05
+  epoch 20 step 100/135 loss 0.5994 lr 8.96e-05
+  epoch 20 step 120/135 loss 0.5984 lr 8.73e-05
+epoch  20 | train loss 0.5995 acc 0.998 | val loss 0.6735 acc 0.996 bal_acc 0.997 macro_f1 0.997 | 98s
+Early stopping: no val_macro_f1 improvement for 7 epochs
+Best val_macro_f1 = 0.9974 at epoch 13
+[val] acc 0.9961 | bal_acc 0.9974 | macro_f1 0.9974
+[test] acc 0.9958 | bal_acc 0.9160 | macro_f1 0.9161
+
+Summary:
+{
+  "all_assets": {
+    "val": {
+      "accuracy": 0.9960886571056062,
+      "balanced_accuracy": 0.9973776223776224,
+      "macro_f1": 0.997377076743624
+    },
+    "test": {
+      "accuracy": 0.9957500393514875,
+      "balanced_accuracy": 0.915958268071917,
+      "macro_f1": 0.9160842438370221
+    }
+  }
+}

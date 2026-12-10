@@ -1,0 +1,9 @@
+task,asset,n,model,balanced acc (%),macro-F1 (%)
+all_assets,glass_insulator,59,efficientnet_b2,81.02 ± 2.51,80.47 ± 2.87
+all_assets,lightning_rod_suspension,251,efficientnet_b2,98.12 ± 1.07,98.96 ± 0.61
+all_assets,vari_grip,281,efficientnet_b2,93.39 ± 5.07,94.40 ± 1.59
+all_assets,yoke_suspension,5762,efficientnet_b2,97.46 ± 4.30,98.22 ± 2.08
+all_assets,glass_insulator,59,densenet121,78.26 ± 2.85,77.70 ± 3.02
+all_assets,lightning_rod_suspension,251,densenet121,97.50 ± 0.00,98.61 ± 0.00
+all_assets,vari_grip,281,densenet121,92.86 ± 0.83,93.91 ± 1.18
+all_assets,yoke_suspension,5762,densenet121,98.31 ± 2.87,98.31 ± 1.45

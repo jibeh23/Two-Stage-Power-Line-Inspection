@@ -1,0 +1,515 @@
+{
+  "task": "all_assets",
+  "arch": "densenet121",
+  "class_names": [
+    "glass_insulator/good",
+    "glass_insulator/missing_cap",
+    "lightning_rod_suspension/good",
+    "lightning_rod_suspension/rust",
+    "polymer_insulator_upper_shackle/corros\u00e3o",
+    "polymer_insulator_upper_shackle/normal",
+    "vari_grip/bird_nest",
+    "vari_grip/good",
+    "vari_grip/rust",
+    "yoke_suspension/good",
+    "yoke_suspension/rust"
+  ],
+  "best_epoch": 8,
+  "best_val_macro_f1": 0.9956844790661724,
+  "val": {
+    "accuracy": 0.9934810951760105,
+    "balanced_accuracy": 0.9956844956844957,
+    "macro_f1": 0.9956844790661724,
+    "per_class": {
+      "glass_insulator/good": {
+        "precision": 0.9807692307692307,
+        "recall": 0.9807692307692307,
+        "f1": 0.9807692307692307,
+        "support": 104
+      },
+      "glass_insulator/missing_cap": {
+        "precision": 0.9807692307692307,
+        "recall": 0.9807692307692307,
+        "f1": 0.9807692307692307,
+        "support": 104
+      },
+      "lightning_rod_suspension/good": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 52
+      },
+      "lightning_rod_suspension/rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 46
+      },
+      "polymer_insulator_upper_shackle/corros\u00e3o": {
+        "precision": 1.0,
+        "recall": 0.990990990990991,
+        "f1": 0.9954751131221719,
+        "support": 111
+      },
+      "polymer_insulator_upper_shackle/normal": {
+        "precision": 0.9910714285714286,
+        "recall": 1.0,
+        "f1": 0.9955156950672646,
+        "support": 111
+      },
+      "vari_grip/bird_nest": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 52
+      },
+      "vari_grip/good": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 54
+      },
+      "vari_grip/rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 44
+      },
+      "yoke_suspension/good": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 45
+      },
+      "yoke_suspension/rust": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 44
+      }
+    },
+    "confusion_matrix": [
+      [
+        102,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        102,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        52,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        46,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        110,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        111,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        52,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        54,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        44,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        45,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        44
+      ]
+    ],
+    "loss": 0.6937122021691274,
+    "per_asset": {
+      "glass_insulator": {
+        "accuracy": 0.9807692307692307,
+        "balanced_accuracy": 0.9807692307692307,
+        "macro_f1": 0.9807692307692307,
+        "n": 208
+      },
+      "lightning_rod_suspension": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 98
+      },
+      "polymer_insulator_upper_shackle": {
+        "accuracy": 0.9954954954954955,
+        "balanced_accuracy": 0.9954954954954955,
+        "macro_f1": 0.9954954040947182,
+        "n": 222
+      },
+      "vari_grip": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 150
+      },
+      "yoke_suspension": {
+        "accuracy": 1.0,
+        "balanced_accuracy": 1.0,
+        "macro_f1": 1.0,
+        "n": 89
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.9957500393514875,
+    "balanced_accuracy": 0.9073748514645713,
+    "macro_f1": 0.9136678333657873,
+    "per_class": {
+      "glass_insulator/good": {
+        "precision": 0.7105263157894737,
+        "recall": 0.9310344827586207,
+        "f1": 0.8059701492537312,
+        "support": 29
+      },
+      "glass_insulator/missing_cap": {
+        "precision": 0.9,
+        "recall": 0.6,
+        "f1": 0.7200000000000001,
+        "support": 30
+      },
+      "lightning_rod_suspension/good": {
+        "precision": 0.9914163090128756,
+        "recall": 1.0,
+        "f1": 0.9956896551724138,
+        "support": 231
+      },
+      "lightning_rod_suspension/rust": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "support": 20
+      },
+      "polymer_insulator_upper_shackle/corros\u00e3o": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "polymer_insulator_upper_shackle/normal": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "vari_grip/bird_nest": {
+        "precision": 0.8148148148148148,
+        "recall": 0.9565217391304348,
+        "f1": 0.8800000000000001,
+        "support": 23
+      },
+      "vari_grip/good": {
+        "precision": 0.9831223628691983,
+        "recall": 0.9789915966386554,
+        "f1": 0.9810526315789474,
+        "support": 238
+      },
+      "vari_grip/rust": {
+        "precision": 1.0,
+        "recall": 0.85,
+        "f1": 0.9189189189189189,
+        "support": 20
+      },
+      "yoke_suspension/good": {
+        "precision": 0.9994777158774373,
+        "recall": 0.9998258446534308,
+        "f1": 0.9996517499564687,
+        "support": 5742
+      },
+      "yoke_suspension/rust": {
+        "precision": 1.0,
+        "recall": 0.9,
+        "f1": 0.9473684210526316,
+        "support": 20
+      }
+    },
+    "confusion_matrix": [
+      [
+        27,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        11,
+        18,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        231,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        22,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        233,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        17,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        5741,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        18
+      ]
+    ],
+    "loss": 0.4253350976375488,
+    "per_asset": {
+      "glass_insulator": {
+        "accuracy": 0.7627118644067796,
+        "balanced_accuracy": 0.7655172413793103,
+        "macro_f1": 0.7629850746268656,
+        "n": 59
+      },
+      "lightning_rod_suspension": {
+        "accuracy": 0.9960159362549801,
+        "balanced_accuracy": 0.975,
+        "macro_f1": 0.9860995735725757,
+        "n": 251
+      },
+      "vari_grip": {
+        "accuracy": 0.9679715302491103,
+        "balanced_accuracy": 0.9285044452563634,
+        "macro_f1": 0.9266571834992888,
+        "n": 281
+      },
+      "yoke_suspension": {
+        "accuracy": 0.9994793474488025,
+        "balanced_accuracy": 0.9499129223267154,
+        "macro_f1": 0.9735536053891805,
+        "n": 5762
+      }
+    }
+  }
+}

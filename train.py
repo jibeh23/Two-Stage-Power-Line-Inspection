@@ -14,6 +14,7 @@ import torch.nn as nn
 import yaml
 from PIL import Image
 from torch.utils.data import DataLoader, Dataset, WeightedRandomSampler
+from torchvision import models as tvm
 from torchvision import transforms
 from transformers import EfficientNetForImageClassification
 
@@ -76,6 +77,7 @@ def _find_dir(parent, name):
 
 
 def _asset_split_dir(root, split, asset):
+
     d = _find_dir(root / split, asset)
     if d is None:
         d = _find_dir(_find_dir(root, asset) or root / "__missing__", split)
@@ -83,6 +85,7 @@ def _asset_split_dir(root, split, asset):
 
 
 def collect_samples(root, split, assets, required=True):
+    """Return a list of (path, asset, class) for the configured assets/classes."""
     samples = []
     for asset, classes in assets.items():
         asset_dir = _asset_split_dir(root, split, asset)
@@ -176,6 +179,39 @@ def build_transforms(cfg):
     return transforms.Compose(train_tf), transforms.Compose(eval_tf)
 
 
+def discover_assets(cfg):
+    d = cfg["data"]
+    root, split = Path(d["root"]), d["train_split"]
+    if not root.is_dir():
+        raise FileNotFoundError(f"data.root does not exist: {root.resolve()}")
+    candidates = {}
+    split_first = _find_dir(root, split)
+    if split_first is not None:                      
+        for a in split_first.iterdir():
+            if a.is_dir():
+                candidates[a.name] = a
+    else:                                            
+        for a in root.iterdir():
+            sd = _find_dir(a, split) if a.is_dir() else None
+            if sd is not None:
+                candidates[a.name] = sd
+    assets = {}
+    for asset, sdir in sorted(candidates.items()):
+        classes = sorted(c.name for c in sdir.iterdir()
+                         if c.is_dir() and any(p.suffix.lower() in IMAGE_EXTS for p in c.rglob("*")))
+        if classes:
+            assets[_norm(asset)] = [_norm(c) for c in classes]
+    if not assets:
+        found = sorted(c.name for c in root.iterdir() if c.is_dir())
+        raise FileNotFoundError(
+            f"Could not discover any <asset>/{split}/<class>/ (or {split}/<asset>/<class>/) image "
+            f"folders in {root.resolve()}. Folders found there: {found}")
+    print("[info] Discovered assets/classes from disk:")
+    for a, cs in assets.items():
+        print(f"    {a}: {cs}")
+    return assets
+
+
 def build_tasks(cfg):
     """Return a list of tasks: (task_name, {asset: [classes]})."""
     assets = cfg["data"]["assets"]
@@ -237,24 +273,97 @@ def load_splits(cfg, task_assets, class_names, multi_asset):
 # --------------------------------------------------------------------------- #
 # Model / optimisation
 # --------------------------------------------------------------------------- #
+ARCHS = ("efficientnet", "densenet121")
+
+
+class ImageClassifier(nn.Module):
+    """One interface for every architecture: forward(x) -> logits, a pretrained
+    backbone and a newly initialised classification head, and save()/load()."""
+
+    def __init__(self, arch, class_names, dropout=0.3, pretrained=True, hf_model=None):
+        super().__init__()
+        if arch not in ARCHS:
+            raise ValueError(f"Unknown model.arch '{arch}'; choose from {ARCHS}")
+        self.arch, self.class_names, self.dropout = arch, list(class_names), dropout
+        n = len(self.class_names)
+        if arch == "efficientnet":
+            self.net = hf_model or EfficientNetForImageClassification.from_pretrained(
+                pretrained,
+                num_labels=n,
+                id2label=dict(enumerate(self.class_names)),
+                label2id={c: i for i, c in enumerate(self.class_names)},
+                ignore_mismatched_sizes=True,     # replace the 1000-class ImageNet head
+                dropout_rate=dropout,
+            )
+        elif arch == "densenet121":
+            self.net = tvm.densenet121(weights=tvm.DenseNet121_Weights.IMAGENET1K_V1 if pretrained else None)
+            self.net.classifier = nn.Sequential(nn.Dropout(dropout),
+                                                nn.Linear(self.net.classifier.in_features, n))
+
+    def forward(self, x):
+        return self.net(pixel_values=x).logits if self.arch == "efficientnet" else self.net(x)
+
+    def head(self):
+        return self.net.classifier   # the final layer is called "classifier" in both architectures
+
+    def head_parameters(self):
+        return list(self.head().parameters())
+
+    def backbone_parameters(self):
+        head_ids = {id(p) for p in self.head_parameters()}
+        return [p for p in self.net.parameters() if id(p) not in head_ids]
+
+    def save(self, path):
+        path = Path(path)
+        path.mkdir(parents=True, exist_ok=True)
+        if self.arch == "efficientnet":
+            self.net.save_pretrained(path)
+        else:
+            torch.save(self.net.state_dict(), path / "model.pt")
+        with open(path / "classifier.json", "w") as f:
+            json.dump({"arch": self.arch, "class_names": self.class_names, "dropout": self.dropout}, f, indent=2)
+
+    @classmethod
+    def load(cls, path):
+        path = Path(path)
+        meta_file = path / "classifier.json"
+        if meta_file.exists():
+            meta = json.loads(meta_file.read_text())
+        else:  # checkpoint saved by the earlier EfficientNet-only version of this script
+            hf_cfg = json.loads((path / "config.json").read_text())
+            names = [hf_cfg["id2label"][str(i)] for i in range(len(hf_cfg["id2label"]))]
+            meta = {"arch": "efficientnet", "class_names": names, "dropout": hf_cfg.get("dropout_rate", 0.3)}
+        if meta["arch"] == "efficientnet":
+            return cls("efficientnet", meta["class_names"], meta["dropout"],
+                       hf_model=EfficientNetForImageClassification.from_pretrained(path))
+        model = cls(meta["arch"], meta["class_names"], meta["dropout"], pretrained=False)
+        model.net.load_state_dict(torch.load(path / "model.pt", map_location="cpu"))
+        return model
+
+
+def model_arch(cfg):
+    m = cfg["model"]
+    if m.get("arch"):
+        return m["arch"]
+    return "efficientnet"   # configs written before model.arch existed
+
+
 def build_model(cfg, class_names):
     m = cfg["model"]
     n = len(class_names)
     if m.get("num_classes", "auto") not in ("auto", None) and int(m["num_classes"]) != n:
         raise ValueError(f"model.num_classes={m['num_classes']} but config defines {n} classes")
-    model = EfficientNetForImageClassification.from_pretrained(
-        m["pretrained"],
-        num_labels=n,
-        id2label={i: c for i, c in enumerate(class_names)},
-        label2id={c: i for i, c in enumerate(class_names)},
-        ignore_mismatched_sizes=m.get("ignore_mismatched_sizes", True),
-        dropout_rate=m.get("dropout", 0.3),
-    )
-    return model
+    pretrained = m.get("pretrained", True)
+    if pretrained in (None, False, "none"):
+        pretrained = False
+    arch = model_arch(cfg)
+    if arch == "efficientnet" and not isinstance(pretrained, str):
+        raise ValueError("model.pretrained must name a Hugging Face checkpoint for EfficientNet")
+    return ImageClassifier(arch, class_names, dropout=m.get("dropout", 0.3), pretrained=pretrained)
 
 
 def set_backbone_trainable(model, trainable):
-    for p in model.efficientnet.parameters():
+    for p in model.backbone_parameters():
         p.requires_grad = trainable
 
 
@@ -262,8 +371,8 @@ def build_optimizer(cfg, model):
     o = cfg["training"]["optimizer"]
     lr = float(o["lr"])
     groups = [
-        {"params": list(model.efficientnet.parameters()), "lr": lr * float(o.get("backbone_lr_mult", 1.0))},
-        {"params": list(model.classifier.parameters()), "lr": lr},
+        {"params": model.backbone_parameters(), "lr": lr * float(o.get("backbone_lr_mult", 1.0))},
+        {"params": model.head_parameters(), "lr": lr},
     ]
     name = o.get("name", "adamw").lower()
     if name == "adamw":
@@ -347,15 +456,16 @@ def evaluate(model, loader, criterion, device, amp):
     for x, y, i in loader:
         x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
         with torch.autocast(device_type=device.type, enabled=amp):
-            logits = model(pixel_values=x).logits
+            logits = model(x)
         loss = criterion(logits.float(), y)
         total_loss += loss.item() * len(y)
         n += len(y)
         p = logits.float().softmax(-1)
         y_true += y.tolist()
         y_pred += p.argmax(-1).tolist()
-        probs += p.max(-1).values.tolist()
+        probs.append(p.cpu().numpy())
         idxs += i.tolist()
+    probs = np.concatenate(probs) if probs else np.zeros((0, 0))
     return total_loss / max(1, n), y_true, y_pred, idxs, probs
 
 
@@ -375,10 +485,18 @@ def make_loader(items, transform, cfg, train, sampler=None):
     )
 
 
-def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
+def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir, eval_only=False):
     out_dir.mkdir(parents=True, exist_ok=True)
     tcfg = cfg["training"]
     class_names = label_names_for(task_assets, multi_asset)
+    saved_model = None
+    if eval_only:
+        if not (out_dir / "best").exists():
+            raise FileNotFoundError(f"--eval-only needs a saved model in {out_dir / 'best'}")
+        saved_model = ImageClassifier.load(out_dir / "best")
+        if sorted(saved_model.class_names) != sorted(class_names):
+            raise ValueError(f"Saved model classes {saved_model.class_names} don't match the data's {class_names}")
+        class_names = saved_model.class_names   # keep the label order the model was trained with
     n_cls = len(class_names)
 
     train_items, val_items, test_items = load_splits(cfg, task_assets, class_names, multi_asset)
@@ -399,10 +517,13 @@ def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
     train_loader = make_loader(train_items, train_tf, cfg, train=True, sampler=sampler)
     val_loader = make_loader(val_items, eval_tf, cfg, train=False)
 
-    model = build_model(cfg, class_names).to(device)
-    optimizer = build_optimizer(cfg, model)
-    scheduler = build_scheduler(cfg, optimizer, len(train_loader))
     criterion = build_loss(cfg, counts, device)
+    if eval_only:
+        model = saved_model
+    else:
+        model = build_model(cfg, class_names).to(device)
+        optimizer = build_optimizer(cfg, model)
+        scheduler = build_scheduler(cfg, optimizer, len(train_loader))
     amp = bool(tcfg.get("mixed_precision", False)) and device.type == "cuda"
     scaler = torch.amp.GradScaler("cuda", enabled=amp)
 
@@ -418,8 +539,11 @@ def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
     best_score = -math.inf if mode == "max" else math.inf
     best_epoch, bad_epochs = -1, 0
     history = []
+    if eval_only and (out_dir / "metrics.json").exists():
+        old = json.loads((out_dir / "metrics.json").read_text())
+        best_epoch, best_score = old.get("best_epoch", -1), old.get(f"best_{monitor}", best_score)
 
-    for epoch in range(1, tcfg["epochs"] + 1):
+    for epoch in range(1, 0 if eval_only else tcfg["epochs"] + 1):
         set_backbone_trainable(model, not (always_frozen or epoch <= freeze_epochs))
         model.train()
         t0, run_loss, seen, correct = time.time(), 0.0, 0, 0
@@ -427,7 +551,7 @@ def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
             x, y = x.to(device, non_blocking=True), y.to(device, non_blocking=True)
             optimizer.zero_grad(set_to_none=True)
             with torch.autocast(device_type=device.type, enabled=amp):
-                logits = model(pixel_values=x).logits
+                logits = model(x)
             loss = criterion(logits.float(), y)
             scaler.scale(loss).backward()
             if tcfg.get("grad_clip_norm"):
@@ -467,11 +591,11 @@ def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
         if improved:
             best_score, best_epoch, bad_epochs = score, epoch, 0
             if ck.get("save_best", True):
-                model.save_pretrained(out_dir / "best")
+                model.save(out_dir / "best")
         else:
             bad_epochs += 1
         if ck.get("save_last", True):
-            model.save_pretrained(out_dir / "last")
+            model.save(out_dir / "last")
 
         with open(out_dir / "history.csv", "w", newline="") as f:
             w = csv.DictWriter(f, fieldnames=list(history[0]))
@@ -482,12 +606,17 @@ def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
             print(f"Early stopping: no {monitor} improvement for {patience} epochs")
             break
 
-    print(f"Best {monitor} = {best_score:.4f} at epoch {best_epoch}")
+    if not eval_only:
+        print(f"Best {monitor} = {best_score:.4f} at epoch {best_epoch}")
 
     # ---- Final evaluation with the best checkpoint ---- #
-    if ck.get("save_best", True) and (out_dir / "best").exists():
-        model = EfficientNetForImageClassification.from_pretrained(out_dir / "best").to(device)
-    results = {"task": task_name, "class_names": class_names,
+    if eval_only:
+        model = model.to(device)
+    elif ck.get("save_best", True) and (out_dir / "best").exists():
+        model = ImageClassifier.load(out_dir / "best").to(device)
+        if model.class_names != class_names:
+            raise ValueError(f"Saved model classes {model.class_names} don't match the data's {class_names}")
+    results = {"task": task_name, "arch": model.arch, "class_names": class_names,
                "best_epoch": best_epoch, f"best_{monitor}": best_score}
     eval_sets = {"val": val_items}
     if test_items:
@@ -512,12 +641,14 @@ def run_task(cfg, task_name, task_assets, multi_asset, device, out_dir):
               f"macro_f1 {m['macro_f1']:.4f}")
 
         if cfg.get("logging", {}).get("save_predictions", False):
+
             with open(out_dir / f"predictions_{split}.csv", "w", newline="") as f:
                 w = csv.writer(f)
-                w.writerow(["path", "asset", "true", "pred", "confidence"])
+                w.writerow(["path", "asset", "true", "pred", "confidence"] + [f"p_{c}" for c in class_names])
                 for k, i in enumerate(idxs):
                     path, _, asset = items[i]
-                    w.writerow([str(path), asset, class_names[yt[k]], class_names[yp[k]], f"{probs[k]:.4f}"])
+                    w.writerow([str(path), asset, class_names[yt[k]], class_names[yp[k]],
+                                f"{probs[k].max():.6f}"] + [f"{v:.6f}" for v in probs[k]])
 
     with open(out_dir / "metrics.json", "w") as f:
         json.dump(results, f, indent=2)
@@ -529,24 +660,30 @@ def main():
     ap.add_argument("--config", default="configs/EffectiveNet.yaml")
     ap.add_argument("--set", nargs="*", default=[], metavar="KEY=VALUE",
                     help="override config values, e.g. training.epochs=5")
+    ap.add_argument("--eval-only", action="store_true",
+                    help="skip training: reload <output_dir>/best and re-run the final evaluation "
+                         "(e.g. to add probability columns to an older run's predictions)")
     args = ap.parse_args()
 
     cfg = load_config(args.config, args.set)
+    if cfg["data"].get("assets") in ("auto", None):
+        cfg["data"]["assets"] = discover_assets(cfg)
     exp = cfg["experiment"]
     set_seed(exp["seed"], exp.get("deterministic", False))
     device = resolve_device(exp.get("device", "cuda"))
 
     out_root = Path(exp["output_dir"])
     out_root.mkdir(parents=True, exist_ok=True)
-    with open(out_root / "config_resolved.yaml", "w") as f:
-        yaml.safe_dump(copy.deepcopy(cfg), f, sort_keys=False)
+    if not args.eval_only:
+        with open(out_root / "config_resolved.yaml", "w") as f:
+            yaml.safe_dump(copy.deepcopy(cfg), f, sort_keys=False)
 
     tasks = build_tasks(cfg)
     multi_asset = cfg["data"].get("mode", "single_model") == "single_model"
     summary = {}
     for name, task_assets in tasks:
         out_dir = out_root if len(tasks) == 1 else out_root / name
-        res = run_task(cfg, name, task_assets, multi_asset, device, out_dir)
+        res = run_task(cfg, name, task_assets, multi_asset, device, out_dir, eval_only=args.eval_only)
         summary[name] = {s: {k: res[s][k] for k in ("accuracy", "balanced_accuracy", "macro_f1")}
                          for s in ("val", "test") if s in res}
 

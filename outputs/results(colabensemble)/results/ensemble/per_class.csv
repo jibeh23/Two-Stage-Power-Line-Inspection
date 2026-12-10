@@ -1,0 +1,56 @@
+task,method,class,support,recall (%),f1 (%)
+all_assets,efficientnet_b2,glass_insulator/good,29,94.3,82.9
+all_assets,efficientnet_b2,glass_insulator/missing_cap,30,67.8,78.1
+all_assets,efficientnet_b2,lightning_rod_suspension/good,231,99.6,98.9
+all_assets,efficientnet_b2,lightning_rod_suspension/rust,20,96.7,98.3
+all_assets,efficientnet_b2,polymer_insulator_upper_shackle/corrosão,0,0.0,0.0
+all_assets,efficientnet_b2,polymer_insulator_upper_shackle/normal,0,0.0,0.0
+all_assets,efficientnet_b2,vari_grip/bird_nest,23,91.3,90.0
+all_assets,efficientnet_b2,vari_grip/good,238,98.9,98.5
+all_assets,efficientnet_b2,vari_grip/rust,20,90.0,94.6
+all_assets,efficientnet_b2,yoke_suspension/good,5742,99.9,99.9
+all_assets,efficientnet_b2,yoke_suspension/rust,20,95.0,96.5
+all_assets,densenet121,glass_insulator/good,29,95.4,81.4
+all_assets,densenet121,glass_insulator/missing_cap,30,61.1,73.6
+all_assets,densenet121,lightning_rod_suspension/good,231,100.0,99.4
+all_assets,densenet121,lightning_rod_suspension/rust,20,95.0,97.4
+all_assets,densenet121,polymer_insulator_upper_shackle/corrosão,0,0.0,0.0
+all_assets,densenet121,polymer_insulator_upper_shackle/normal,0,0.0,0.0
+all_assets,densenet121,vari_grip/bird_nest,23,89.9,88.6
+all_assets,densenet121,vari_grip/good,238,98.7,98.5
+all_assets,densenet121,vari_grip/rust,20,90.0,94.7
+all_assets,densenet121,yoke_suspension/good,5742,99.9,100.0
+all_assets,densenet121,yoke_suspension/rust,20,96.7,96.7
+all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/good,29,96.6,83.6
+all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/missing_cap,30,64.4,76.8
+all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/good,231,100.0,99.8
+all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/rust,20,96.7,98.3
+all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/corrosão,0,0.0,0.0
+all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/normal,0,0.0,0.0
+all_assets,avg(efficientnet_b2 + densenet121),vari_grip/bird_nest,23,92.8,92.1
+all_assets,avg(efficientnet_b2 + densenet121),vari_grip/good,238,99.2,99.1
+all_assets,avg(efficientnet_b2 + densenet121),vari_grip/rust,20,96.7,98.3
+all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/good,5742,100.0,100.0
+all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/rust,20,100.0,100.0
+all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/good,29,93.1,81.4
+all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/missing_cap,30,64.4,75.3
+all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/good,231,100.0,99.1
+all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/rust,20,95.0,97.4
+all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/corrosão,0,0.0,0.0
+all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/normal,0,0.0,0.0
+all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/bird_nest,23,92.8,90.2
+all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/good,238,98.7,98.7
+all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/rust,20,93.3,96.4
+all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/good,5742,99.9,100.0
+all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/rust,20,96.7,98.2
+all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/good,29,93.1,82.7
+all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/missing_cap,30,66.7,76.9
+all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/good,231,100.0,99.4
+all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/rust,20,95.0,97.4
+all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/corrosão,0,0.0,0.0
+all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/normal,0,0.0,0.0
+all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/bird_nest,23,92.8,91.5
+all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/good,238,99.0,98.9
+all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/rust,20,93.3,96.4
+all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/good,5742,100.0,100.0
+all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/rust,20,96.7,98.3

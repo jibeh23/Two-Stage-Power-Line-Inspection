@@ -1,0 +1,17 @@
+{
+  "arch": "densenet121",
+  "class_names": [
+    "glass_insulator/good",
+    "glass_insulator/missing_cap",
+    "lightning_rod_suspension/good",
+    "lightning_rod_suspension/rust",
+    "polymer_insulator_upper_shackle/corros\u00e3o",
+    "polymer_insulator_upper_shackle/normal",
+    "vari_grip/bird_nest",
+    "vari_grip/good",
+    "vari_grip/rust",
+    "yoke_suspension/good",
+    "yoke_suspension/rust"
+  ],
+  "dropout": 0.3
+}
