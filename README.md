@@ -198,8 +198,6 @@ It matches the models seed by seed and compares each model alone, the average of
 
 It unpacks the dataset (including the zips inside the zip), trains both models for 3 seeds, saves every run to Drive as it finishes and skips finished runs if Colab disconnects. It ends with the comparison tables, learning curves, confusion matrices and the ensemble results.
 
-See [`docs/efficientnet_baseline.md`](docs/efficientnet_baseline.md) for a section-by-section explanation of the configs and `train.py`.
-
 ## Known limitations
 
 - **Sphere** has only 26 boxes and none in validation or test, so the detector can't be scored on it.
