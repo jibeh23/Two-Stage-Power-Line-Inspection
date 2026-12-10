@@ -1,0 +1,2 @@
+task,seeds,accuracy (%),balanced acc (%),macro-F1 (%),best epoch
+all_assets,3,99.61 ± 0.08,92.60 ± 2.35,93.07 ± 0.48,"21, 24, 12"

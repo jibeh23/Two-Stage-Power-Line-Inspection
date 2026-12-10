@@ -1,0 +1,5 @@
+asset,n,accuracy (%),balanced acc (%),macro-F1 (%)
+glass_insulator,59,80.79 ± 2.59,81.02 ± 2.51,80.47 ± 2.87
+lightning_rod_suspension,251,99.34 ± 0.46,98.12 ± 1.07,98.96 ± 0.61
+vari_grip,281,97.63 ± 0.41,93.39 ± 5.07,94.40 ± 1.59
+yoke_suspension,5762,99.91 ± 0.12,97.46 ± 4.30,98.22 ± 2.08
