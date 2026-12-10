@@ -10,3 +10,9 @@ outputs/runs/*/train_batch*.jpg
 outputs/runs/*/val_batch*.jpg
 outputs/runs/smoke*/
 outputs/eval/smoke*
+
+# extra run folders and images we don't need in git
+outputs/runs/demo/
+outputs/eval/*/val_batch*.jpg
+__pycache__/
+.ipynb_checkpoints/

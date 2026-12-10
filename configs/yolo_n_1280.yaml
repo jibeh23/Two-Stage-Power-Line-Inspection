@@ -1,6 +1,7 @@
 model: yolov8n.pt
 imgsz: 1280
-epochs: 50
-batch: 16
+epochs: 25
+batch: 8
 seed: 42
 device: 0
+workers: 4
