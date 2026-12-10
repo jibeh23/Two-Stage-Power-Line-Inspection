@@ -1,0 +1,108 @@
+# EfficientNet-B2 baseline: InsPLAD-fault supervised classification
+#
+# Fine-tunes the ImageNet-pretrained Hugging Face checkpoint
+# (google/efficientnet-b2) to classify each power-line asset crop
+# as normal or as one of its fault types.
+
+experiment:
+  name: efficientnet_b2_insplad_baseline
+  seed: 42
+  output_dir: outputs/efficientnet_b2
+  device: cpu              # cuda | cpu | mps
+  num_workers: 4
+  deterministic: false
+
+data:
+  root: C:\Users\iibeh\finalegr\egr444-final-project\data\InsPLAD_Dataset(1)\supervised_fault_classification\defect_supervised
+  # Layout: <split>/<asset>/<class>/*.jpg or <asset>/<split>/<class>/*.jpg
+  # InsPLAD-fault ships <asset>/{annotations,train,val}; there is no test folder.
+  # Its "val" folder is held out as the test set, and model selection uses a
+  # stratified split carved from train, so reported scores aren't tuned on.
+  train_split: train
+  val_split: null           # null = carve validation out of train
+  test_split: val
+  val_fraction: 0.15
+  stratify: true
+
+  # Per-asset fault classes in InsPLAD-fault.
+  # "single_model" trains one head on all asset/class pairs (11 classes);
+  # "per_asset" trains one model per asset (binary, or 3-way for vari-grip).
+  mode: single_model        # single_model | per_asset
+  assets:
+    glass_insulator: [good, missing_cap]
+    lightning_rod_suspension: [good, rust]
+    polymer_insulator_upper_shackle: [good, rust]
+    vari_grip: [good, rust, bird_nest]
+    yoke_suspension: [good, rust]
+
+model:
+  name: efficientnet-b2
+  pretrained: google/efficientnet-b2
+  num_classes: auto         # resolved from data.assets and data.mode
+  ignore_mismatched_sizes: true   # swap the 1000-class ImageNet head for a new one
+  dropout: 0.3
+  freeze_backbone: false
+  freeze_epochs: 0          # >0 trains only the head for the first N epochs
+
+preprocessing:
+  image_size: 260           # native EfficientNet-B2 resolution
+  # ImageNet statistics, as used by EfficientNetImageProcessor
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+augmentation:
+  train:
+    random_resized_crop:
+      scale: [0.7, 1.0]
+      ratio: [0.75, 1.333]
+    horizontal_flip: 0.5
+    vertical_flip: 0.0
+    rotation_degrees: 15
+    color_jitter:
+      brightness: 0.2
+      contrast: 0.2
+      saturation: 0.2
+      hue: 0.02
+  eval:
+    resize: 288
+    center_crop: 260
+
+training:
+  epochs: 30
+  batch_size: 32
+  optimizer:
+    name: adamw
+    lr: 3.0e-4
+    backbone_lr_mult: 0.1   # backbone LR = lr * 0.1
+    weight_decay: 1.0e-4
+    betas: [0.9, 0.999]
+  scheduler:
+    name: cosine
+    warmup_epochs: 2
+    min_lr: 1.0e-6
+  loss:
+    name: cross_entropy
+    label_smoothing: 0.1
+    class_weights: balanced # InsPLAD-fault is imbalanced (far more "good" than faulty)
+  # Use either class_weights OR a weighted sampler, not both (that over-corrects).
+  sampler: random           # random | weighted
+  mixed_precision: true
+  grad_clip_norm: 1.0
+  early_stopping:
+    monitor: val_macro_f1
+    mode: max
+    patience: 7
+
+evaluation:
+  metrics: [accuracy, balanced_accuracy, macro_f1, per_class_f1, confusion_matrix]
+  report_per_asset: true
+
+checkpoint:
+  save_best: true
+  monitor: val_macro_f1
+  mode: max
+  save_last: true
+
+logging:
+  log_every_n_steps: 20
+  save_predictions: true
