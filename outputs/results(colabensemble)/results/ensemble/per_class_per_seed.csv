@@ -1,0 +1,166 @@
+seed,task,method,class,recall,f1,support
+0,all_assets,efficientnet_b2,glass_insulator/good,0.9655172413793104,0.8115942028985508,29
+0,all_assets,efficientnet_b2,glass_insulator/missing_cap,0.6,0.7346938775510204,30
+0,all_assets,efficientnet_b2,lightning_rod_suspension/good,0.987012987012987,0.9934640522875817,231
+0,all_assets,efficientnet_b2,lightning_rod_suspension/rust,1.0,1.0,20
+0,all_assets,efficientnet_b2,polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+0,all_assets,efficientnet_b2,polymer_insulator_upper_shackle/normal,0.0,0.0,0
+0,all_assets,efficientnet_b2,vari_grip/bird_nest,0.9565217391304348,0.8979591836734695,23
+0,all_assets,efficientnet_b2,vari_grip/good,0.9831932773109243,0.9873417721518987,238
+0,all_assets,efficientnet_b2,vari_grip/rust,0.95,0.9743589743589743,20
+0,all_assets,efficientnet_b2,yoke_suspension/good,1.0,0.9998258749782343,5742
+0,all_assets,efficientnet_b2,yoke_suspension/rust,1.0,1.0,20
+0,all_assets,densenet121,glass_insulator/good,0.9310344827586207,0.8059701492537312,29
+0,all_assets,densenet121,glass_insulator/missing_cap,0.6,0.7200000000000001,30
+0,all_assets,densenet121,lightning_rod_suspension/good,1.0,0.9956896551724138,231
+0,all_assets,densenet121,lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+0,all_assets,densenet121,polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+0,all_assets,densenet121,polymer_insulator_upper_shackle/normal,0.0,0.0,0
+0,all_assets,densenet121,vari_grip/bird_nest,0.9565217391304348,0.8800000000000001,23
+0,all_assets,densenet121,vari_grip/good,0.9789915966386554,0.9810526315789474,238
+0,all_assets,densenet121,vari_grip/rust,0.85,0.9189189189189189,20
+0,all_assets,densenet121,yoke_suspension/good,0.9998258446534308,0.9996517499564687,5742
+0,all_assets,densenet121,yoke_suspension/rust,0.9,0.9473684210526316,20
+0,all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/good,0.9655172413793104,0.8235294117647058,29
+0,all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/missing_cap,0.6,0.7346938775510204,30
+0,all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/good,1.0,1.0,231
+0,all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/rust,1.0,1.0,20
+0,all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+0,all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+0,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/bird_nest,0.9565217391304348,0.8979591836734695,23
+0,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/good,0.9831932773109243,0.9873417721518987,238
+0,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/rust,0.95,0.9743589743589743,20
+0,all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/good,1.0,0.9999129299085765,5742
+0,all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/rust,1.0,1.0,20
+0,all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/good,0.9310344827586207,0.8059701492537312,29
+0,all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/missing_cap,0.6,0.7200000000000001,30
+0,all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/good,1.0,0.9956896551724138,231
+0,all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+0,all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+0,all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+0,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/bird_nest,0.9565217391304348,0.8800000000000001,23
+0,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/good,0.9789915966386554,0.9810526315789474,238
+0,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/rust,0.85,0.9189189189189189,20
+0,all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/good,0.9998258446534308,0.9996517499564687,5742
+0,all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/rust,0.9,0.9473684210526316,20
+0,all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/good,0.9310344827586207,0.8181818181818181,29
+0,all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/missing_cap,0.6333333333333333,0.7450980392156863,30
+0,all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/good,1.0,0.9978401727861772,231
+0,all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+0,all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+0,all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+0,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/bird_nest,0.9565217391304348,0.9166666666666666,23
+0,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/good,0.9873949579831933,0.9853249475890986,238
+0,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/rust,0.85,0.9189189189189189,20
+0,all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/good,1.0,0.9998258749782343,5742
+0,all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/rust,0.95,0.9743589743589743,20
+1,all_assets,efficientnet_b2,glass_insulator/good,0.9310344827586207,0.8307692307692308,29
+1,all_assets,efficientnet_b2,glass_insulator/missing_cap,0.7,0.7924528301886793,30
+1,all_assets,efficientnet_b2,lightning_rod_suspension/good,1.0,0.9746835443037974,231
+1,all_assets,efficientnet_b2,lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+1,all_assets,efficientnet_b2,polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+1,all_assets,efficientnet_b2,polymer_insulator_upper_shackle/normal,0.0,0.0,0
+1,all_assets,efficientnet_b2,vari_grip/bird_nest,0.9565217391304348,0.8979591836734695,23
+1,all_assets,efficientnet_b2,vari_grip/good,0.9831932773109243,0.9852631578947368,238
+1,all_assets,efficientnet_b2,vari_grip/rust,0.95,0.9743589743589743,20
+1,all_assets,efficientnet_b2,yoke_suspension/good,0.9977359804946012,0.998866707348967,5742
+1,all_assets,efficientnet_b2,yoke_suspension/rust,1.0,0.975609756097561,20
+1,all_assets,densenet121,glass_insulator/good,1.0,0.8055555555555556,29
+1,all_assets,densenet121,glass_insulator/missing_cap,0.5333333333333333,0.6956521739130436,30
+1,all_assets,densenet121,lightning_rod_suspension/good,1.0,0.9956896551724138,231
+1,all_assets,densenet121,lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+1,all_assets,densenet121,polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+1,all_assets,densenet121,polymer_insulator_upper_shackle/normal,0.0,0.0,0
+1,all_assets,densenet121,vari_grip/bird_nest,0.8695652173913043,0.888888888888889,23
+1,all_assets,densenet121,vari_grip/good,0.9915966386554622,0.9853862212943632,238
+1,all_assets,densenet121,vari_grip/rust,0.9,0.9473684210526316,20
+1,all_assets,densenet121,yoke_suspension/good,0.9991292232671543,0.9994773519163763,5742
+1,all_assets,densenet121,yoke_suspension/rust,1.0,0.9523809523809523,20
+1,all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/good,1.0,0.8656716417910448,29
+1,all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/missing_cap,0.6666666666666666,0.8,30
+1,all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/good,1.0,0.9956896551724138,231
+1,all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+1,all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+1,all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+1,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/bird_nest,0.9565217391304348,0.9361702127659574,23
+1,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/good,0.9915966386554622,0.9936842105263158,238
+1,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/rust,1.0,1.0,20
+1,all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/good,0.9998258446534308,0.9998258446534308,5742
+1,all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/rust,1.0,1.0,20
+1,all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/good,0.9310344827586207,0.8059701492537312,29
+1,all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/missing_cap,0.6333333333333333,0.7450980392156863,30
+1,all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/good,1.0,0.9871794871794872,231
+1,all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+1,all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+1,all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+1,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/bird_nest,0.9565217391304348,0.9361702127659574,23
+1,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/good,0.9915966386554622,0.9936842105263158,238
+1,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/rust,1.0,1.0,20
+1,all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/good,0.9991292232671543,0.999564421987978,5742
+1,all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/rust,1.0,1.0,20
+1,all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/good,0.9310344827586207,0.8307692307692308,29
+1,all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/missing_cap,0.6666666666666666,0.7692307692307692,30
+1,all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/good,1.0,0.9871794871794872,231
+1,all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+1,all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+1,all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+1,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/bird_nest,0.9565217391304348,0.8979591836734695,23
+1,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/good,0.9831932773109243,0.9894291754756871,238
+1,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/rust,1.0,1.0,20
+1,all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/good,0.9991292232671543,0.9994773519163763,5742
+1,all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/rust,1.0,1.0,20
+2,all_assets,efficientnet_b2,glass_insulator/good,0.9310344827586207,0.8437500000000001,29
+2,all_assets,efficientnet_b2,glass_insulator/missing_cap,0.7333333333333333,0.8148148148148148,30
+2,all_assets,efficientnet_b2,lightning_rod_suspension/good,1.0,0.9978401727861772,231
+2,all_assets,efficientnet_b2,lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+2,all_assets,efficientnet_b2,polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+2,all_assets,efficientnet_b2,polymer_insulator_upper_shackle/normal,0.0,0.0,0
+2,all_assets,efficientnet_b2,vari_grip/bird_nest,0.8260869565217391,0.9047619047619047,23
+2,all_assets,efficientnet_b2,vari_grip/good,1.0,0.9834710743801653,238
+2,all_assets,efficientnet_b2,vari_grip/rust,0.8,0.888888888888889,20
+2,all_assets,efficientnet_b2,yoke_suspension/good,1.0,0.9997388352050144,5742
+2,all_assets,efficientnet_b2,yoke_suspension/rust,0.85,0.9189189189189189,20
+2,all_assets,densenet121,glass_insulator/good,0.9310344827586207,0.8307692307692308,29
+2,all_assets,densenet121,glass_insulator/missing_cap,0.7,0.7924528301886793,30
+2,all_assets,densenet121,lightning_rod_suspension/good,1.0,0.9914163090128755,231
+2,all_assets,densenet121,lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+2,all_assets,densenet121,polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+2,all_assets,densenet121,polymer_insulator_upper_shackle/normal,0.0,0.0,0
+2,all_assets,densenet121,vari_grip/bird_nest,0.8695652173913043,0.888888888888889,23
+2,all_assets,densenet121,vari_grip/good,0.9915966386554622,0.9874476987447698,238
+2,all_assets,densenet121,vari_grip/rust,0.95,0.9743589743589743,20
+2,all_assets,densenet121,yoke_suspension/good,0.9994775339602926,0.9997386987196237,5742
+2,all_assets,densenet121,yoke_suspension/rust,1.0,1.0,20
+2,all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/good,0.9310344827586207,0.8181818181818181,29
+2,all_assets,avg(efficientnet_b2 + densenet121),glass_insulator/missing_cap,0.6666666666666666,0.7692307692307692,30
+2,all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/good,1.0,0.9978401727861772,231
+2,all_assets,avg(efficientnet_b2 + densenet121),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+2,all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+2,all_assets,avg(efficientnet_b2 + densenet121),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+2,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/bird_nest,0.8695652173913043,0.9302325581395349,23
+2,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/good,1.0,0.9916666666666667,238
+2,all_assets,avg(efficientnet_b2 + densenet121),vari_grip/rust,0.95,0.9743589743589743,20
+2,all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/good,1.0,1.0,5742
+2,all_assets,avg(efficientnet_b2 + densenet121),yoke_suspension/rust,1.0,1.0,20
+2,all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/good,0.9310344827586207,0.8307692307692308,29
+2,all_assets,fallback(densenet121 -> efficientnet_b2),glass_insulator/missing_cap,0.7,0.7924528301886793,30
+2,all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/good,1.0,0.9914163090128755,231
+2,all_assets,fallback(densenet121 -> efficientnet_b2),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+2,all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+2,all_assets,fallback(densenet121 -> efficientnet_b2),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+2,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/bird_nest,0.8695652173913043,0.888888888888889,23
+2,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/good,0.9915966386554622,0.9874476987447698,238
+2,all_assets,fallback(densenet121 -> efficientnet_b2),vari_grip/rust,0.95,0.9743589743589743,20
+2,all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/good,0.9994775339602926,0.9997386987196237,5742
+2,all_assets,fallback(densenet121 -> efficientnet_b2),yoke_suspension/rust,1.0,1.0,20
+2,all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/good,0.9310344827586207,0.8307692307692308,29
+2,all_assets,fallback(efficientnet_b2 -> densenet121),glass_insulator/missing_cap,0.7,0.7924528301886793,30
+2,all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/good,1.0,0.9978401727861772,231
+2,all_assets,fallback(efficientnet_b2 -> densenet121),lightning_rod_suspension/rust,0.95,0.9743589743589743,20
+2,all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/corrosão,0.0,0.0,0
+2,all_assets,fallback(efficientnet_b2 -> densenet121),polymer_insulator_upper_shackle/normal,0.0,0.0,0
+2,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/bird_nest,0.8695652173913043,0.9302325581395349,23
+2,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/good,1.0,0.9916666666666667,238
+2,all_assets,fallback(efficientnet_b2 -> densenet121),vari_grip/rust,0.95,0.9743589743589743,20
+2,all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/good,1.0,0.9999129299085765,5742
+2,all_assets,fallback(efficientnet_b2 -> densenet121),yoke_suspension/rust,0.95,0.9743589743589743,20

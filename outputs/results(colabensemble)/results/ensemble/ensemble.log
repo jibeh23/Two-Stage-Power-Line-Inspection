@@ -1,0 +1,11 @@
+efficientnet_b2: finished seeds [0, 1, 2]
+densenet121: finished seeds [0, 1, 2]
+Combining seeds present for every model: [0, 1, 2]
+
+Saved results to /content/drive/MyDrive/egr444/results/ensemble
+      task                                   method     kind  seeds test accuracy (%) test balanced_accuracy (%) test macro_f1 (%) val macro_f1 (%) threshold (per seed) test fallback rate (%)  Δ macro-F1 vs best single (pts)  Δ bal. acc vs best single (pts) reference single model
+all_assets       avg(efficientnet_b2 + densenet121) ensemble      3      99.73 ± 0.03               94.03 ± 1.10      94.22 ± 0.85     99.54 ± 0.25                                                                         1.97                             2.17            densenet121
+all_assets fallback(efficientnet_b2 -> densenet121) fallback      3      99.67 ± 0.05               92.95 ± 1.28      93.50 ± 0.82     99.62 ± 0.18     0.77, 0.51, 0.65                    1.0                             1.25                             1.09            densenet121
+all_assets                          efficientnet_b2   single      3      99.61 ± 0.08               92.60 ± 2.35      93.07 ± 0.48     99.51 ± 0.22                                                                         0.83                             0.74            densenet121
+all_assets fallback(densenet121 -> efficientnet_b2) fallback      3      99.63 ± 0.05               92.67 ± 1.71      92.98 ± 1.40     99.62 ± 0.18     0.00, 0.71, 0.00                    0.3                             0.73                             0.81            densenet121
+all_assets                              densenet121   single      3      99.61 ± 0.05               91.86 ± 1.27      92.25 ± 1.32     99.59 ± 0.13                                                                         0.00                             0.00            densenet121

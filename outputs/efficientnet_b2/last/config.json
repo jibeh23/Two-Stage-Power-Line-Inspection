@@ -1,0 +1,108 @@
+{
+  "architectures": [
+    "EfficientNetForImageClassification"
+  ],
+  "batch_norm_eps": 0.001,
+  "batch_norm_momentum": 0.99,
+  "depth_coefficient": 1.2,
+  "depth_divisor": 8,
+  "depthwise_padding": [
+    5,
+    8,
+    16
+  ],
+  "drop_connect_rate": 0.2,
+  "dropout_rate": 0.3,
+  "dtype": "float32",
+  "expand_ratios": [
+    1,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "hidden_act": "swish",
+  "hidden_dim": 1408,
+  "id2label": {
+    "0": "glass_insulator/good",
+    "1": "glass_insulator/missing_cap",
+    "2": "lightning_rod_suspension/good",
+    "3": "lightning_rod_suspension/rust",
+    "4": "polymer_insulator_upper_shackle/good",
+    "5": "polymer_insulator_upper_shackle/rust",
+    "6": "vari_grip/good",
+    "7": "vari_grip/rust",
+    "8": "vari_grip/bird_nest",
+    "9": "yoke_suspension/good",
+    "10": "yoke_suspension/rust"
+  },
+  "image_size": 260,
+  "in_channels": [
+    32,
+    16,
+    24,
+    40,
+    80,
+    112,
+    192
+  ],
+  "initializer_range": 0.02,
+  "kernel_sizes": [
+    3,
+    3,
+    5,
+    3,
+    5,
+    5,
+    3
+  ],
+  "label2id": {
+    "glass_insulator/good": 0,
+    "glass_insulator/missing_cap": 1,
+    "lightning_rod_suspension/good": 2,
+    "lightning_rod_suspension/rust": 3,
+    "polymer_insulator_upper_shackle/good": 4,
+    "polymer_insulator_upper_shackle/rust": 5,
+    "vari_grip/bird_nest": 8,
+    "vari_grip/good": 6,
+    "vari_grip/rust": 7,
+    "yoke_suspension/good": 9,
+    "yoke_suspension/rust": 10
+  },
+  "model_type": "efficientnet",
+  "num_block_repeats": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    4,
+    1
+  ],
+  "num_channels": 3,
+  "num_hidden_layers": 64,
+  "out_channels": [
+    16,
+    24,
+    40,
+    80,
+    112,
+    192,
+    320
+  ],
+  "pooling_type": "mean",
+  "squeeze_expansion_ratio": 0.25,
+  "strides": [
+    1,
+    2,
+    2,
+    2,
+    1,
+    2,
+    1
+  ],
+  "transformers_version": "5.26.0",
+  "width_coefficient": 1.1
+}

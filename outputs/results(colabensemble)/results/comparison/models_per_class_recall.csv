@@ -1,0 +1,12 @@
+task,class,support,efficientnet_b2,densenet121
+all_assets,glass_insulator/good,29,94.25 ± 1.99,95.40 ± 3.98
+all_assets,glass_insulator/missing_cap,30,67.78 ± 6.94,61.11 ± 8.39
+all_assets,lightning_rod_suspension/good,231,99.57 ± 0.75,100.00 ± 0.00
+all_assets,lightning_rod_suspension/rust,20,96.67 ± 2.89,95.00 ± 0.00
+all_assets,polymer_insulator_upper_shackle/corrosão,0,0.00 ± 0.00,0.00 ± 0.00
+all_assets,polymer_insulator_upper_shackle/normal,0,0.00 ± 0.00,0.00 ± 0.00
+all_assets,vari_grip/bird_nest,23,91.30 ± 7.53,89.86 ± 5.02
+all_assets,vari_grip/good,238,98.88 ± 0.97,98.74 ± 0.73
+all_assets,vari_grip/rust,20,90.00 ± 8.66,90.00 ± 5.00
+all_assets,yoke_suspension/good,5742,99.92 ± 0.13,99.95 ± 0.03
+all_assets,yoke_suspension/rust,20,95.00 ± 8.66,96.67 ± 5.77

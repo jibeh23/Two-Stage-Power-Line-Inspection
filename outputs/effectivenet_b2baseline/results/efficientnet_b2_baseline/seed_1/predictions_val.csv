@@ -1,0 +1,768 @@
+path,asset,true,pred,confidence
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0016_cadeia_isolador_vidro_340.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.6486
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0030_cadeia_isolador_vidro_349.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8283
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0190_cadeia_isolador_vidro_206.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8642
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0223_cadeia_isolador_vidro_238.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7798
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0333_cadeia_isolador_vidro_129.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8464
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0412_cadeia_isolador_vidro_114.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7969
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0426_cadeia_isolador_vidro_121.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8662
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0519_cadeia_isolador_vidro_40.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8088
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0520_cadeia_isolador_vidro_41.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8513
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 01-12-2020_DJI_0537_cadeia_isolador_vidro_50.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7964
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0043_cadeia_isolador_vidro_681.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8452
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0081_cadeia_isolador_vidro_639.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8778
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0163_cadeia_isolador_vidro_624.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8323
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0182_cadeia_isolador_vidro_572.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8308
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0212_cadeia_isolador_vidro_590.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8088
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0217_cadeia_isolador_vidro_595.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8537
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0311_cadeia_isolador_vidro_503.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8800
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0319_cadeia_isolador_vidro_510.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7570
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0337_cadeia_isolador_vidro_523.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8272
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0341_cadeia_isolador_vidro_526.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8261
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0358_cadeia_isolador_vidro_452.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8357
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0393_cadeia_isolador_vidro_474.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7748
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0446_cadeia_isolador_vidro_435.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7726
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 02-12-2020_DJI_0522_cadeia_isolador_vidro_401.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8450
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0014_cadeia_isolador_vidro_1031.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8351
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0020_cadeia_isolador_vidro_1037.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8429
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0084_cadeia_isolador_vidro_999.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8496
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0163_cadeia_isolador_vidro_977.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8336
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0260_cadeia_isolador_vidro_819.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.6344
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0278_cadeia_isolador_vidro_833.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8074
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0281_cadeia_isolador_vidro_840.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.4359
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0419_cadeia_isolador_vidro_800.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.5488
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0483_cadeia_isolador_vidro_766.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8090
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 03-12-2020_DJI_0537_cadeia_isolador_vidro_739.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7727
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 04-12-2020_DJI_0606_cadeia_isolador_vidro_1233.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8279
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 04-12-2020_DJI_0615_cadeia_isolador_vidro_1236.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8042
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 04-12-2020_DJI_0842_cadeia_isolador_vidro_1123.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8342
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 04-12-2020_DJI_0897_cadeia_isolador_vidro_1102.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8002
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0021_cadeia_isolador_vidro_1397.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.6649
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0077_cadeia_isolador_vidro_1387.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8670
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0095_cadeia_isolador_vidro_1362.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8262
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0145_cadeia_isolador_vidro_1345.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7987
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0150_cadeia_isolador_vidro_1349.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8428
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0224_cadeia_isolador_vidro_1300.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8845
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 07-12-2020_DJI_0228_cadeia_isolador_vidro_1301.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7753
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 08-12-2020_DJI_0368_cadeia_isolador_vidro_1413.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7155
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 08-12-2020_DJI_0420_cadeia_isolador_vidro_1442.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8851
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 16-11-2020_DJI_0010_cadeia_isolador_vidro_1493.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8350
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 16-11-2020_DJI_0047_cadeia_isolador_vidro_1482.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7599
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 16-11-2020_DJI_0049_cadeia_isolador_vidro_1484.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7453
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 16-11-2020_DJI_0065_cadeia_isolador_vidro_1452.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8954
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 19-10-2020_DJI_0065_cadeia_isolador_vidro_17.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8963
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 21-10-2020_DJI_0401_cadeia_isolador_vidro_1561.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.9064
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 21-10-2020_DJI_0453_cadeia_isolador_vidro_1579.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7082
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 21-10-2020_DJI_0500_cadeia_isolador_vidro_1603.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8266
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 21-10-2020_DJI_0563_cadeia_isolador_vidro_1637.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.6698
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 21-10-2020_DJI_0610_cadeia_isolador_vidro_1534.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8170
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 21-10-2020_DJI_0620_cadeia_isolador_vidro_1537.jpg,glass_insulator,glass_insulator/good,glass_insulator/missing_cap,0.7138
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0192_cadeia_isolador_vidro_1859.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8540
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0296_cadeia_isolador_vidro_1797.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8783
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0311_cadeia_isolador_vidro_1807.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8097
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0330_cadeia_isolador_vidro_1818.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8419
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0366_cadeia_isolador_vidro_1706.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8575
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0389_cadeia_isolador_vidro_1719.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8232
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0403_cadeia_isolador_vidro_1728.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8651
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0437_cadeia_isolador_vidro_1763.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.3799
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 25-11-2020_DJI_0601_cadeia_isolador_vidro_1688.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8184
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0041_cadeia_isolador_vidro_2246.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8141
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0085_cadeia_isolador_vidro_2178.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8651
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0087_cadeia_isolador_vidro_2180.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8518
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0111_cadeia_isolador_vidro_2200.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8365
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0186_cadeia_isolador_vidro_2162.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8738
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0251_cadeia_isolador_vidro_2125.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8170
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0334_cadeia_isolador_vidro_2082.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8331
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0346_cadeia_isolador_vidro_1897.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8777
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0409_cadeia_isolador_vidro_1940.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7878
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0439_cadeia_isolador_vidro_1959.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8647
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0493_cadeia_isolador_vidro_1990.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8493
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0498_cadeia_isolador_vidro_1995.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8217
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 26-11-2020_DJI_0556_cadeia_isolador_vidro_2025.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7819
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0015_cadeia_isolador_vidro_2601.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7617
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0017_cadeia_isolador_vidro_2603.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8224
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0144_cadeia_isolador_vidro_2538.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8982
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0208_cadeia_isolador_vidro_2487.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8460
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0228_cadeia_isolador_vidro_2502.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8375
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0233_cadeia_isolador_vidro_2503.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8250
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0243_cadeia_isolador_vidro_2505.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8486
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0366_cadeia_isolador_vidro_2420.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8586
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0384_cadeia_isolador_vidro_2425.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8687
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0408_cadeia_isolador_vidro_2357.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8241
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0454_cadeia_isolador_vidro_2387.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8693
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0461_cadeia_isolador_vidro_2394.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8684
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 27-11-2020_DJI_0603_cadeia_isolador_vidro_2306.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8074
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0040_cadeia_isolador_vidro_2958.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8080
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0114_cadeia_isolador_vidro_2872.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8297
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0163_cadeia_isolador_vidro_2938.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8279
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0267_cadeia_isolador_vidro_2794.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.6461
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0275_cadeia_isolador_vidro_2799.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7164
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0284_cadeia_isolador_vidro_2801.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7740
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0292_cadeia_isolador_vidro_2807.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8373
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0307_cadeia_isolador_vidro_2748.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.7966
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0351_cadeia_isolador_vidro_2774.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8636
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0390_cadeia_isolador_vidro_2728.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8740
+/content/data/defect_supervised/glass-insulator/train/good/Fotos 30-11-2020_DJI_0512_cadeia_isolador_vidro_2666.jpg,glass_insulator,glass_insulator/good,glass_insulator/good,0.8586
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 01-12-2020_DJI_0014_cadeia_isolador_vidro_338_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8018
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 01-12-2020_DJI_0350_cadeia_isolador_vidro_141_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7699
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 01-12-2020_DJI_0350_cadeia_isolador_vidro_141_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7687
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0325_cadeia_isolador_vidro_877_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8458
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0325_cadeia_isolador_vidro_877_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8543
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0333_cadeia_isolador_vidro_884_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8575
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0333_cadeia_isolador_vidro_884_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8486
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0335_cadeia_isolador_vidro_886_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8623
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0336_cadeia_isolador_vidro_887_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7811
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0336_cadeia_isolador_vidro_887_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8607
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0336_cadeia_isolador_vidro_887_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8315
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0336_cadeia_isolador_vidro_887_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8260
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0337_cadeia_isolador_vidro_888_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8157
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0337_cadeia_isolador_vidro_888_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8313
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0346_cadeia_isolador_vidro_892_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8405
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0346_cadeia_isolador_vidro_892_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8380
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0347_cadeia_isolador_vidro_893_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8688
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0354_cadeia_isolador_vidro_901_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8066
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0354_cadeia_isolador_vidro_901_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8198
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0354_cadeia_isolador_vidro_901_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8500
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0360_cadeia_isolador_vidro_910_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8150
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0361_cadeia_isolador_vidro_912_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8275
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0365_cadeia_isolador_vidro_917.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8453
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0365_cadeia_isolador_vidro_917_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8553
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0365_cadeia_isolador_vidro_917_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8558
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0366_cadeia_isolador_vidro_918_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8071
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0367_cadeia_isolador_vidro_921.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8388
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0367_cadeia_isolador_vidro_921_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8531
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0367_cadeia_isolador_vidro_921_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8852
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0368_cadeia_isolador_vidro_922_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8500
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0368_cadeia_isolador_vidro_922_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8956
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0368_cadeia_isolador_vidro_922_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8854
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0403_cadeia_isolador_vidro_792_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8466
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0556_cadeia_isolador_vidro_697_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8594
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 03-12-2020_DJI_0558_cadeia_isolador_vidro_699_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8603
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 07-12-2020_DJI_0135_cadeia_isolador_vidro_1339_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8341
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 07-12-2020_DJI_0182_cadeia_isolador_vidro_1321_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7931
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 07-12-2020_DJI_0193_cadeia_isolador_vidro_1327_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8564
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 07-12-2020_DJI_0193_cadeia_isolador_vidro_1327_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8315
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 07-12-2020_DJI_0194_cadeia_isolador_vidro_1328_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8769
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 07-12-2020_DJI_0194_cadeia_isolador_vidro_1328_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8909
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 08-12-2020_DJI_0376_cadeia_isolador_vidro_1420.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7270
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 08-12-2020_DJI_0376_cadeia_isolador_vidro_1420_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8140
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 08-12-2020_DJI_0379_cadeia_isolador_vidro_1423_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7824
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 08-12-2020_DJI_0379_cadeia_isolador_vidro_1423_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7712
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 08-12-2020_DJI_0379_cadeia_isolador_vidro_1423_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7947
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 16-11-2020_DJI_0013_cadeia_isolador_vidro_1494_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8494
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 16-11-2020_DJI_0013_cadeia_isolador_vidro_1494_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8810
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 16-11-2020_DJI_0024_cadeia_isolador_vidro_1502_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8283
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 16-11-2020_DJI_0024_cadeia_isolador_vidro_1502_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7869
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 16-11-2020_DJI_0024_cadeia_isolador_vidro_1502_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8392
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 16-11-2020_DJI_0031_cadeia_isolador_vidro_1503.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.6891
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0061_cadeia_isolador_vidro_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8085
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0063_cadeia_isolador_vidro_5_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8173
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0063_cadeia_isolador_vidro_5_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8033
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0063_cadeia_isolador_vidro_5_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8225
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0064_cadeia_isolador_vidro_6_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8516
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0067_cadeia_isolador_vidro_12.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/good,0.7851
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0067_cadeia_isolador_vidro_12_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8470
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0073_cadeia_isolador_vidro_24_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8072
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0073_cadeia_isolador_vidro_24_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8470
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0073_cadeia_isolador_vidro_24_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8342
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 19-10-2020_DJI_0073_cadeia_isolador_vidro_24_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7971
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0536_cadeia_isolador_vidro_1613_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8102
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0537_cadeia_isolador_vidro_1614.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.4390
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0537_cadeia_isolador_vidro_1614_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7900
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0540_cadeia_isolador_vidro_1620_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8686
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0555_cadeia_isolador_vidro_1626.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8092
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0556_cadeia_isolador_vidro_1627.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8466
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0556_cadeia_isolador_vidro_1627_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8515
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0557_cadeia_isolador_vidro_1630_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8531
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0557_cadeia_isolador_vidro_1630_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8258
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0560_cadeia_isolador_vidro_1632_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8629
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0560_cadeia_isolador_vidro_1632_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8350
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1638.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8618
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1638_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7625
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1638_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8536
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1638_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8202
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1639_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7675
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1639_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7948
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0566_cadeia_isolador_vidro_1639_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7019
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0626_cadeia_isolador_vidro_1543_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7383
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0628_cadeia_isolador_vidro_1545.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8814
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0629_cadeia_isolador_vidro_1546_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7959
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0629_cadeia_isolador_vidro_1546_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.7907
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0631_cadeia_isolador_vidro_1548_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8614
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0631_cadeia_isolador_vidro_1548_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8770
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0631_cadeia_isolador_vidro_1548_4.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8606
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0631_cadeia_isolador_vidro_1548_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8522
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 21-10-2020_DJI_0631_cadeia_isolador_vidro_1548_7.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8225
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0196_cadeia_isolador_vidro_1863.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8780
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0196_cadeia_isolador_vidro_1863_6.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8889
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0448_cadeia_isolador_vidro_1773_3.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8891
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0448_cadeia_isolador_vidro_1774_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8668
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0448_cadeia_isolador_vidro_1774_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8562
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0449_cadeia_isolador_vidro_1775_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8628
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0450_cadeia_isolador_vidro_1777_5.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8484
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0450_cadeia_isolador_vidro_1777_8.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8904
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0451_cadeia_isolador_vidro_1779_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8239
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0451_cadeia_isolador_vidro_1780_0.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8558
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 25-11-2020_DJI_0451_cadeia_isolador_vidro_1780_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8455
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 27-11-2020_DJI_0104_cadeia_isolador_vidro_2586_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8523
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 30-11-2020_DJI_0144_cadeia_isolador_vidro_2922_1.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8421
+/content/data/defect_supervised/glass-insulator/train/missing-cap/Fotos 30-11-2020_DJI_0144_cadeia_isolador_vidro_2922_2.jpg,glass_insulator,glass_insulator/missing_cap,glass_insulator/missing_cap,0.8345
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 01-12-2020_DJI_0360_suspensao_para_raio_20.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9390
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 01-12-2020_DJI_0474_suspensao_para_raio_16.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9267
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 02-12-2020_DJI_0388_suspensao_para_raio_40.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8257
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 04-12-2020_DJI_0732_suspensao_para_raio_91.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9216
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 04-12-2020_DJI_0963_suspensao_para_raio_80.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9223
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 09-12-2020_DJI_0321_suspensao_para_raio_132.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8961
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 10-12-2020_DJI_0170_suspensao_para_raio_157.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8898
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 10-12-2020_DJI_0350_suspensao_para_raio_148.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9292
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 11-12-2020_DJI_0082_suspensao_para_raio_181.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9160
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 11-12-2020_DJI_0144_suspensao_para_raio_180.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9447
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 11-12-2020_DJI_0184_suspensao_para_raio_178.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9377
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 14-12-2020_DJI_0266_suspensao_para_raio_199.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9131
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 16-11-2020_DJI_0106_suspensao_para_raio_234.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9405
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 16-11-2020_DJI_0136_suspensao_para_raio_232.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9032
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 16-11-2020_DJI_0150_suspensao_para_raio_228.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9136
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 16-11-2020_DJI_0204_suspensao_para_raio_218.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9427
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 16-12-2020_DJI_0057_suspensao_para_raio_253.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9100
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 16-12-2020_DJI_0381_suspensao_para_raio_241.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9013
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 18-11-2020_DJI_0083_suspensao_para_raio_379.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8828
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 18-11-2020_DJI_0136_suspensao_para_raio_352.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9096
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 18-11-2020_DJI_0143_suspensao_para_raio_357.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9033
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 18-11-2020_DJI_0169_suspensao_para_raio_346.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8975
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 18-11-2020_DJI_0199_suspensao_para_raio_336.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9180
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 18-11-2020_DJI_0224_suspensao_para_raio_326.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9070
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-10-2020_DJI_0015_suspensao_para_raio_5.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9037
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-11-2020_DJI_0010_suspensao_para_raio_431.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9161
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-11-2020_DJI_0036_suspensao_para_raio_424.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8910
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-11-2020_DJI_0059_suspensao_para_raio_422.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9080
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-11-2020_DJI_0085_suspensao_para_raio_411.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9126
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-11-2020_DJI_0133_suspensao_para_raio_410.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8169
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 19-11-2020_DJI_0181_suspensao_para_raio_397.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9091
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-10-2020_DJI_0167_suspensao_para_raio_462.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9121
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-10-2020_DJI_0216_suspensao_para_raio_468.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9209
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-10-2020_DJI_0221_suspensao_para_raio_473.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9222
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-10-2020_DJI_0223_suspensao_para_raio_475.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9182
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-10-2020_DJI_0311_suspensao_para_raio_454.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8704
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-10-2020_DJI_0326_suspensao_para_raio_459.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8949
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-11-2020_DJI_0064_suspensao_para_raio_533.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8950
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 20-11-2020_DJI_0301_suspensao_para_raio_490.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8732
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 22-10-2020_DJI_0779_suspensao_para_raio_550.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9001
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 22-10-2020_DJI_0844_suspensao_para_raio_561.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9325
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 22-10-2020_DJI_0846_suspensao_para_raio_563.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9282
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 23-11-2020_DJI_0168_suspensao_para_raio_600.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9099
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 23-11-2020_DJI_0292_suspensao_para_raio_595.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9061
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 24-11-2020_DJI_0111_suspensao_para_raio_629.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8745
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 24-11-2020_DJI_0290_suspensao_para_raio_624.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9185
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 26-11-2020_DJI_0434_suspensao_para_raio_650.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9504
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 26-11-2020_DJI_0508_suspensao_para_raio_653.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9123
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 27-11-2020_DJI_0517_suspensao_para_raio_669.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.8839
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 27-11-2020_DJI_0592_suspensao_para_raio_666.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9262
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 30-11-2020_DJI_0337_suspensao_para_raio_697.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9056
+/content/data/defect_supervised/lightning-rod-suspension/train/good/Fotos 30-11-2020_DJI_0457_suspensao_para_raio_693.jpg,lightning_rod_suspension,lightning_rod_suspension/good,lightning_rod_suspension/good,0.9237
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/01-06-2021_DJI_0092_20_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9371
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/01-06-2021_DJI_0245_72_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9363
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/01-06-2021_DJI_0451_139_8.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9456
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/01-06-2021_DJI_0593_169_5.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9612
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/01-06-2021_DJI_0593_169_7.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9027
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0044_192_2.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9207
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0046_194_1.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9461
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0046_194_8.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9404
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0376_263_0.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9412
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0376_263_2.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.8978
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0376_263_3.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9344
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0376_263_7.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9402
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0591_279_2.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9368
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0591_279_3.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9302
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0591_279_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9243
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0592_280_3.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9197
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/02-06-2021_DJI_0638_291_3.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9528
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/08-06-2021_DJI_0370_409_5.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9232
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/08-06-2021_DJI_0420_430.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9263
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/08-06-2021_DJI_0420_430_4.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9219
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/08-06-2021_DJI_0420_430_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9063
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/08-06-2021_DJI_0420_430_8.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9166
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/09-06-2021_DJI_0298_525_1.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9043
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/09-06-2021_DJI_0298_525_4.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.8973
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/09-06-2021_DJI_0299_526_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9244
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/09-06-2021_DJI_0402_539_2.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9720
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/09-06-2021_DJI_0402_539_8.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9339
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/10-06-2021_DJI_0006_604_5.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9415
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/10-06-2021_DJI_0006_604_7.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9383
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/10-06-2021_DJI_0374_679_5.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9065
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/10-06-2021_DJI_0467_698_5.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.8988
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0004_714_7.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9308
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0049_727_0.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9251
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0050_728.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9290
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0050_728_4.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9367
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0050_728_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9216
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0098_732_1.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9225
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0098_732_5.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9480
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0098_732_6.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9197
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0098_732_8.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9468
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0196_758.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9233
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0196_758_0.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9297
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0196_758_1.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9190
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0196_758_2.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9268
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/15-06-2021_DJI_0397_802_4.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9500
+/content/data/defect_supervised/lightning-rod-suspension/train/rust/Fotos 09-12-2020_DJI_0298_suspensao_para_raio_131_0.jpg,lightning_rod_suspension,lightning_rod_suspension/rust,lightning_rod_suspension/rust,0.9322
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0005_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8207
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0005_2_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8418
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0005_2_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8940
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0005_2_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8039
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0037_9_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7716
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0073_13_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8188
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0074_14_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7653
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0074_14_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8235
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0192_58_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8080
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0271_83.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7424
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0271_83_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8449
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0329_98_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8088
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0512_149_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8083
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0512_149_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7442
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0512_149_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7933
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0546_158_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8392
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/01-06-2021_DJI_0569_163_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8847
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0008_182_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7857
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0008_182_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7644
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0008_182_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8079
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0009_183.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8275
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0009_183_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8114
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0048_195_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8302
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0048_195_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8277
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0048_195_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8413
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0142_225_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8193
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0292_247_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8403
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0292_247_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7817
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0293_248_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7869
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0334_255.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7967
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0334_255_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8300
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0379_265.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7819
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0379_265_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7807
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0500_274_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8378
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0500_274_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8404
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0527_275_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8280
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0528_276_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8506
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0528_276_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8365
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0569_278.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7506
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0595_282_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8408
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0595_282_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8081
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0595_282_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8357
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0596_283_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8463
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0643_293_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7980
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0644_294.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7215
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/02-06-2021_DJI_0644_294_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8694
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0007_296.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7725
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0007_296_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8137
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0054_310_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7005
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0080_319_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7374
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0201_340.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7597
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0201_340_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8241
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0202_341_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8591
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0226_343_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8314
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0226_343_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8028
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0321_397.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7928
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0322_398.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8293
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0322_398_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8369
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0322_398_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8207
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0322_398_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8576
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0346_404_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7981
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0372_410_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8350
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/08-06-2021_DJI_0374_412_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8728
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0083_463_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7879
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0083_463_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8254
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0083_463_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7858
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0083_463_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8264
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0084_464_0.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8522
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0084_464_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8703
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0184_475.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7881
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0184_475_0.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8414
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0184_475_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8066
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0184_475_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7941
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0185_476_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8193
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0185_476_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7764
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0186_477_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8551
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0211_490_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8508
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0301_527_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8038
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0303_529.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8319
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0303_529_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8440
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0303_529_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8337
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0405_541_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8539
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0405_541_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8043
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0457_561_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7934
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0457_561_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7966
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0482_593_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8222
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/09-06-2021_DJI_0483_594_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8149
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 11-12-2020_DJI_0046_manilha_isolador_superior_917_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8416
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 11-12-2020_DJI_0046_manilha_isolador_superior_917_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8314
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 11-12-2020_DJI_0124_manilha_isolador_superior_897_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8303
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0083_manilha_isolador_superior_16_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8127
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0084_manilha_isolador_superior_17_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8352
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0085_manilha_isolador_superior_18_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.6930
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0085_manilha_isolador_superior_18_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8120
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0085_manilha_isolador_superior_18_5.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7334
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0088_manilha_isolador_superior_19_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8032
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0088_manilha_isolador_superior_19_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8449
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0089_manilha_isolador_superior_20_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8461
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0091_manilha_isolador_superior_22_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8434
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0091_manilha_isolador_superior_22_3.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7930
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0091_manilha_isolador_superior_22_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8142
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 19-10-2020_DJI_0091_manilha_isolador_superior_22_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7557
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0062_manilha_isolador_superior_1394.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/normal,0.5026
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0062_manilha_isolador_superior_1394_2.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7107
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0062_manilha_isolador_superior_1394_6.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.8100
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0062_manilha_isolador_superior_1394_7.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7476
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0063_manilha_isolador_superior_1395.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7210
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0063_manilha_isolador_superior_1395_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7346
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0121_manilha_isolador_superior_1402.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.4810
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0121_manilha_isolador_superior_1402_1.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7516
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/corrosão/Fotos 23-10-2020_DJI_0121_manilha_isolador_superior_1402_4.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/corrosão,polymer_insulator_upper_shackle/corrosão,0.7340
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0024_manilha_isolador_superior_119.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8269
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0026_manilha_isolador_superior_121.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8387
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0163_manilha_isolador_superior_103.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7549
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0186_manilha_isolador_superior_82.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8083
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0263_manilha_isolador_superior_71.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8571
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0405_manilha_isolador_superior_51.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8655
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0442_manilha_isolador_superior_35.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8119
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 01-12-2020_DJI_0515_manilha_isolador_superior_27.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8691
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0101_manilha_isolador_superior_241.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8455
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0179_manilha_isolador_superior_207.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8556
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0288_manilha_isolador_superior_176.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8037
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0305_manilha_isolador_superior_180.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8508
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0306_manilha_isolador_superior_181.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7868
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0328_manilha_isolador_superior_186.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8549
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0369_manilha_isolador_superior_164.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8376
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 02-12-2020_DJI_0415_manilha_isolador_superior_147.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8376
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0089_manilha_isolador_superior_343.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8613
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0175_manilha_isolador_superior_333.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8085
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0193_manilha_isolador_superior_308.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.9159
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0381_manilha_isolador_superior_297.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8445
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0382_manilha_isolador_superior_298.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8025
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0469_manilha_isolador_superior_288.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8219
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0485_manilha_isolador_superior_292.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8164
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 03-12-2020_DJI_0534_manilha_isolador_superior_277.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8407
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 04-12-2020_DJI_0842_manilha_isolador_superior_403.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8582
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 04-12-2020_DJI_0895_manilha_isolador_superior_389.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8328
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 04-12-2020_DJI_0969_manilha_isolador_superior_384.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8279
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 04-12-2020_DJI_0985_manilha_isolador_superior_365.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8462
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 04-12-2020_DJI_0999_manilha_isolador_superior_367.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8649
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 07-12-2020_DJI_0117_manilha_isolador_superior_528.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8669
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 07-12-2020_DJI_0163_manilha_isolador_superior_517.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8310
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 07-12-2020_DJI_0189_manilha_isolador_superior_501.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8458
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 07-12-2020_DJI_0285_manilha_isolador_superior_484.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8123
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 08-12-2020_DJI_0486_manilha_isolador_superior_622.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8273
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 08-12-2020_DJI_0605_manilha_isolador_superior_588.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8159
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 08-12-2020_DJI_0653_manilha_isolador_superior_580.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8307
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 08-12-2020_DJI_0705_manilha_isolador_superior_575.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8867
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 08-12-2020_DJI_0723_manilha_isolador_superior_563.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7384
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 08-12-2020_DJI_0781_manilha_isolador_superior_557.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8636
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0021_manilha_isolador_superior_747.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8413
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0049_manilha_isolador_superior_730.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8562
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0093_manilha_isolador_superior_719.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8497
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0094_manilha_isolador_superior_720.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8101
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0223_manilha_isolador_superior_682.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7646
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0239_manilha_isolador_superior_688.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8296
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 09-12-2020_DJI_0303_manilha_isolador_superior_656.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8055
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0116_manilha_isolador_superior_820.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8423
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0159_manilha_isolador_superior_810.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8152
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0197_manilha_isolador_superior_800.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8294
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0251_manilha_isolador_superior_773.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8405
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0262_manilha_isolador_superior_777.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8057
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0316_manilha_isolador_superior_770.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8324
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 10-12-2020_DJI_0354_manilha_isolador_superior_760.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8737
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 11-12-2020_DJI_0264_manilha_isolador_superior_874.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8268
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 14-12-2020_DJI_0239_manilha_isolador_superior_977.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8824
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 14-12-2020_DJI_0373_manilha_isolador_superior_972.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7836
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 14-12-2020_DJI_0533_manilha_isolador_superior_954.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8703
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-11-2020_DJI_0028_manilha_isolador_superior_1029.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8622
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-11-2020_DJI_0098_manilha_isolador_superior_1019.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8214
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-11-2020_DJI_0109_manilha_isolador_superior_1021.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7734
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-11-2020_DJI_0122_manilha_isolador_superior_1014.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8000
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-12-2020_DJI_0009_manilha_isolador_superior_1087.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8527
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-12-2020_DJI_0061_manilha_isolador_superior_1091.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8397
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-12-2020_DJI_0093_manilha_isolador_superior_1079.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8682
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-12-2020_DJI_0507_manilha_isolador_superior_1050.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8050
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-12-2020_DJI_0596_manilha_isolador_superior_1032.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8210
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 16-12-2020_DJI_0619_manilha_isolador_superior_1036.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8445
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 17-11-2020_DJI_0024_manilha_isolador_superior_1139.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8102
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 17-11-2020_DJI_0025_manilha_isolador_superior_1140.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7812
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 17-12-2020_DJI_0087_manilha_isolador_superior_1172.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8292
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 17-12-2020_DJI_0126_manilha_isolador_superior_1176.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8384
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 17-12-2020_DJI_0127_manilha_isolador_superior_1177.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7001
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 18-11-2020_DJI_0211_manilha_isolador_superior_1192.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8902
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 18-11-2020_DJI_0239_manilha_isolador_superior_1189.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8755
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-10-2020_DJI_0052_manilha_isolador_superior_8.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8420
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-11-2020_DJI_0008_manilha_isolador_superior_1248.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8431
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-11-2020_DJI_0019_manilha_isolador_superior_1252.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8503
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-11-2020_DJI_0055_manilha_isolador_superior_1239.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8375
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-11-2020_DJI_0092_manilha_isolador_superior_1236.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7937
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-11-2020_DJI_0097_manilha_isolador_superior_1238.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8446
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 19-11-2020_DJI_0172_manilha_isolador_superior_1225.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8017
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 20-10-2020_DJI_0103_manilha_isolador_superior_1260.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8478
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 20-10-2020_DJI_0108_manilha_isolador_superior_1265.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8032
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 20-11-2020_DJI_0060_manilha_isolador_superior_1332.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8202
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 20-11-2020_DJI_0229_manilha_isolador_superior_1309.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8590
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 20-11-2020_DJI_0247_manilha_isolador_superior_1305.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8528
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 21-10-2020_DJI_0376_manilha_isolador_superior_1349.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8007
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 22-10-2020_DJI_0698_manilha_isolador_superior_1367.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7780
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 22-10-2020_DJI_0714_manilha_isolador_superior_1369.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8134
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 22-10-2020_DJI_0826_manilha_isolador_superior_1390.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8216
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 22-10-2020_DJI_0879_manilha_isolador_superior_1384.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8220
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 23-10-2020_DJI_0205_manilha_isolador_superior_1426.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8742
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 24-11-2020_DJI_0023_manilha_isolador_superior_1494.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7652
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 24-11-2020_DJI_0074_manilha_isolador_superior_1487.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7781
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 24-11-2020_DJI_0102_manilha_isolador_superior_1488.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8215
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 24-11-2020_DJI_0539_manilha_isolador_superior_1466.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8433
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 24-11-2020_DJI_0594_manilha_isolador_superior_1461.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8185
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0007_manilha_isolador_superior_1522.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8424
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0189_manilha_isolador_superior_1513.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8473
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0211_manilha_isolador_superior_1514.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8349
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0225_manilha_isolador_superior_1515.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8463
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0226_manilha_isolador_superior_1516.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.7974
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0275_manilha_isolador_superior_1512.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8309
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 25-11-2020_DJI_0604_manilha_isolador_superior_1499.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8176
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 26-11-2020_DJI_0074_manilha_isolador_superior_1555.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8507
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 26-11-2020_DJI_0179_manilha_isolador_superior_1553.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8507
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 26-11-2020_DJI_0269_manilha_isolador_superior_1544.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8632
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 26-11-2020_DJI_0342_manilha_isolador_superior_1525.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8159
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 27-11-2020_DJI_0122_manilha_isolador_superior_1609.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8324
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 27-11-2020_DJI_0340_manilha_isolador_superior_1586.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8563
+/content/data/defect_supervised/polymer-insulator-upper-shackle/train/normal/Fotos 30-11-2020_DJI_0035_manilha_isolador_superior_1687.jpg,polymer_insulator_upper_shackle,polymer_insulator_upper_shackle/normal,polymer_insulator_upper_shackle/normal,0.8299
+/content/data/defect_supervised/vari-grip/train/bird-nest/08-06-2021_DJI_0089_322.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9199
+/content/data/defect_supervised/vari-grip/train/bird-nest/08-06-2021_DJI_0285_392_0.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9236
+/content/data/defect_supervised/vari-grip/train/bird-nest/08-06-2021_DJI_0285_392_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8704
+/content/data/defect_supervised/vari-grip/train/bird-nest/10-06-2021_DJI_0244_649_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9279
+/content/data/defect_supervised/vari-grip/train/bird-nest/10-06-2021_DJI_0270_657.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8947
+/content/data/defect_supervised/vari-grip/train/bird-nest/10-06-2021_DJI_0270_657_2.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9088
+/content/data/defect_supervised/vari-grip/train/bird-nest/10-06-2021_DJI_0270_657_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8904
+/content/data/defect_supervised/vari-grip/train/bird-nest/10-06-2021_DJI_0270_657_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8844
+/content/data/defect_supervised/vari-grip/train/bird-nest/10-06-2021_DJI_0271_658_6.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8832
+/content/data/defect_supervised/vari-grip/train/bird-nest/11-06-2021_DJI_0121_4_0.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8949
+/content/data/defect_supervised/vari-grip/train/bird-nest/11-06-2021_DJI_0121_4_1.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9165
+/content/data/defect_supervised/vari-grip/train/bird-nest/11-06-2021_DJI_0121_4_2.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9094
+/content/data/defect_supervised/vari-grip/train/bird-nest/11-06-2021_DJI_0121_4_7.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9215
+/content/data/defect_supervised/vari-grip/train/bird-nest/11-06-2021_DJI_0132_6_1.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8859
+/content/data/defect_supervised/vari-grip/train/bird-nest/11-06-2021_DJI_0132_6_2.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9512
+/content/data/defect_supervised/vari-grip/train/bird-nest/15-06-2021_DJI_0016_718_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9101
+/content/data/defect_supervised/vari-grip/train/bird-nest/15-06-2021_DJI_0016_718_7.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8992
+/content/data/defect_supervised/vari-grip/train/bird-nest/15-06-2021_DJI_0016_719.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9560
+/content/data/defect_supervised/vari-grip/train/bird-nest/15-06-2021_DJI_0044_725_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8644
+/content/data/defect_supervised/vari-grip/train/bird-nest/15-06-2021_DJI_0044_726_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9236
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 02-12-2020_DJI_0492_vari_grip_57_0.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9469
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 17-11-2020_DJI_0303_vari_grip_479.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8741
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 17-11-2020_DJI_0303_vari_grip_479_2.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8656
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 17-11-2020_DJI_0303_vari_grip_479_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8838
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 18-11-2020_DJI_0209_vari_grip_530_1.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8593
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 18-11-2020_DJI_0209_vari_grip_530_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8965
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 19-11-2020_DJI_0140_vari_grip_571_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8999
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 19-11-2020_DJI_0149_vari_grip_573_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9077
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 19-11-2020_DJI_0150_vari_grip_574_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8722
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 19-11-2020_DJI_0150_vari_grip_574_8.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9113
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 19-11-2020_DJI_0150_vari_grip_575_1.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9078
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 19-11-2020_DJI_0150_vari_grip_575_8.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8998
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 23-11-2020_DJI_0279_vari_grip_768_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9257
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 23-11-2020_DJI_0279_vari_grip_768_8.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9164
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0207_vari_grip_861_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8931
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0563_vari_grip_841_7.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9003
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0564_vari_grip_843_2.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9203
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0564_vari_grip_843_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8987
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0586_vari_grip_845_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9426
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0586_vari_grip_845_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8767
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0586_vari_grip_845_8.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9012
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0586_vari_grip_846.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9366
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0586_vari_grip_846_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9170
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0588_vari_grip_847.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9693
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 25-11-2020_DJI_0588_vari_grip_847_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9678
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 26-11-2020_DJI_0214_vari_grip_906_1.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8794
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 26-11-2020_DJI_0215_vari_grip_908_8.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9382
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 27-11-2020_DJI_0491_vari_grip_933_4.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9068
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 27-11-2020_DJI_0491_vari_grip_933_5.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9222
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 27-11-2020_DJI_0566_vari_grip_924_1.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9059
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 27-11-2020_DJI_0566_vari_grip_924_7.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.9039
+/content/data/defect_supervised/vari-grip/train/bird-nest/Fotos 27-11-2020_DJI_0566_vari_grip_925_3.jpg,vari_grip,vari_grip/bird_nest,vari_grip/bird_nest,0.8404
+/content/data/defect_supervised/vari-grip/train/good/Fotos 01-12-2020_DJI_0078_vari_grip_48.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8602
+/content/data/defect_supervised/vari-grip/train/good/Fotos 01-12-2020_DJI_0278_vari_grip_38.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8881
+/content/data/defect_supervised/vari-grip/train/good/Fotos 01-12-2020_DJI_0342_vari_grip_32.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8776
+/content/data/defect_supervised/vari-grip/train/good/Fotos 01-12-2020_DJI_0457_vari_grip_24.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9021
+/content/data/defect_supervised/vari-grip/train/good/Fotos 01-12-2020_DJI_0458_vari_grip_26.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9016
+/content/data/defect_supervised/vari-grip/train/good/Fotos 02-12-2020_DJI_0372_vari_grip_69.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9268
+/content/data/defect_supervised/vari-grip/train/good/Fotos 02-12-2020_DJI_0374_vari_grip_71.jpg,vari_grip,vari_grip/good,vari_grip/good,0.6949
+/content/data/defect_supervised/vari-grip/train/good/Fotos 02-12-2020_DJI_0427_vari_grip_61.jpg,vari_grip,vari_grip/good,vari_grip/good,0.7630
+/content/data/defect_supervised/vari-grip/train/good/Fotos 03-12-2020_DJI_0457_vari_grip_109.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9060
+/content/data/defect_supervised/vari-grip/train/good/Fotos 03-12-2020_DJI_0457_vari_grip_110.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9282
+/content/data/defect_supervised/vari-grip/train/good/Fotos 04-12-2020_DJI_0611_vari_grip_176.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8876
+/content/data/defect_supervised/vari-grip/train/good/Fotos 04-12-2020_DJI_0659_vari_grip_171.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8963
+/content/data/defect_supervised/vari-grip/train/good/Fotos 04-12-2020_DJI_0950_vari_grip_142.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9054
+/content/data/defect_supervised/vari-grip/train/good/Fotos 07-12-2020_DJI_0099_vari_grip_188.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9225
+/content/data/defect_supervised/vari-grip/train/good/Fotos 07-12-2020_DJI_0141_vari_grip_184.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8659
+/content/data/defect_supervised/vari-grip/train/good/Fotos 08-12-2020_DJI_0451_vari_grip_223.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9071
+/content/data/defect_supervised/vari-grip/train/good/Fotos 08-12-2020_DJI_0534_vari_grip_215.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9024
+/content/data/defect_supervised/vari-grip/train/good/Fotos 08-12-2020_DJI_0573_vari_grip_210.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9098
+/content/data/defect_supervised/vari-grip/train/good/Fotos 08-12-2020_DJI_0573_vari_grip_211.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9383
+/content/data/defect_supervised/vari-grip/train/good/Fotos 08-12-2020_DJI_0652_vari_grip_205.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9246
+/content/data/defect_supervised/vari-grip/train/good/Fotos 09-12-2020_DJI_0018_vari_grip_271.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8754
+/content/data/defect_supervised/vari-grip/train/good/Fotos 09-12-2020_DJI_0060_vari_grip_266.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8859
+/content/data/defect_supervised/vari-grip/train/good/Fotos 09-12-2020_DJI_0271_vari_grip_242.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9322
+/content/data/defect_supervised/vari-grip/train/good/Fotos 10-12-2020_DJI_0021_vari_grip_330.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9299
+/content/data/defect_supervised/vari-grip/train/good/Fotos 10-12-2020_DJI_0100_vari_grip_311.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9091
+/content/data/defect_supervised/vari-grip/train/good/Fotos 10-12-2020_DJI_0142_vari_grip_305.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9176
+/content/data/defect_supervised/vari-grip/train/good/Fotos 10-12-2020_DJI_0219_vari_grip_287.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9178
+/content/data/defect_supervised/vari-grip/train/good/Fotos 14-12-2020_DJI_0625_vari_grip_394.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8987
+/content/data/defect_supervised/vari-grip/train/good/Fotos 16-12-2020_DJI_0034_vari_grip_475.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8693
+/content/data/defect_supervised/vari-grip/train/good/Fotos 16-12-2020_DJI_0188_vari_grip_465.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8542
+/content/data/defect_supervised/vari-grip/train/good/Fotos 17-11-2020_DJI_0190_vari_grip_488.jpg,vari_grip,vari_grip/good,vari_grip/good,0.6408
+/content/data/defect_supervised/vari-grip/train/good/Fotos 17-11-2020_DJI_0219_vari_grip_486.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9348
+/content/data/defect_supervised/vari-grip/train/good/Fotos 18-11-2020_DJI_0028_vari_grip_556.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8915
+/content/data/defect_supervised/vari-grip/train/good/Fotos 18-11-2020_DJI_0247_vari_grip_529.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9199
+/content/data/defect_supervised/vari-grip/train/good/Fotos 19-10-2020_DJI_0044_vari_grip_3.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9078
+/content/data/defect_supervised/vari-grip/train/good/Fotos 19-10-2020_DJI_0045_vari_grip_4.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9039
+/content/data/defect_supervised/vari-grip/train/good/Fotos 19-11-2020_DJI_0167_vari_grip_567.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9046
+/content/data/defect_supervised/vari-grip/train/good/Fotos 20-10-2020_DJI_0206_vari_grip_623.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8540
+/content/data/defect_supervised/vari-grip/train/good/Fotos 20-10-2020_DJI_0211_vari_grip_632.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9039
+/content/data/defect_supervised/vari-grip/train/good/Fotos 20-10-2020_DJI_0242_vari_grip_646.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9316
+/content/data/defect_supervised/vari-grip/train/good/Fotos 20-10-2020_DJI_0243_vari_grip_649.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9213
+/content/data/defect_supervised/vari-grip/train/good/Fotos 20-10-2020_DJI_0335_vari_grip_598.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8889
+/content/data/defect_supervised/vari-grip/train/good/Fotos 22-10-2020_DJI_0864_vari_grip_724.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8637
+/content/data/defect_supervised/vari-grip/train/good/Fotos 23-11-2020_DJI_0009_vari_grip_803.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8963
+/content/data/defect_supervised/vari-grip/train/good/Fotos 23-11-2020_DJI_0122_vari_grip_790.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8986
+/content/data/defect_supervised/vari-grip/train/good/Fotos 23-11-2020_DJI_0177_vari_grip_781.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8748
+/content/data/defect_supervised/vari-grip/train/good/Fotos 23-11-2020_DJI_0243_vari_grip_774.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9017
+/content/data/defect_supervised/vari-grip/train/good/Fotos 24-11-2020_DJI_0101_vari_grip_837.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8992
+/content/data/defect_supervised/vari-grip/train/good/Fotos 24-11-2020_DJI_0451_vari_grip_814.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9384
+/content/data/defect_supervised/vari-grip/train/good/Fotos 25-11-2020_DJI_0307_vari_grip_854.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9277
+/content/data/defect_supervised/vari-grip/train/good/Fotos 26-11-2020_DJI_0416_vari_grip_886.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8706
+/content/data/defect_supervised/vari-grip/train/good/Fotos 27-11-2020_DJI_0353_vari_grip_940.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8361
+/content/data/defect_supervised/vari-grip/train/good/Fotos 30-11-2020_DJI_0438_vari_grip_976.jpg,vari_grip,vari_grip/good,vari_grip/good,0.8806
+/content/data/defect_supervised/vari-grip/train/good/Fotos 30-11-2020_DJI_0503_vari_grip_973.jpg,vari_grip,vari_grip/good,vari_grip/good,0.9087
+/content/data/defect_supervised/vari-grip/train/rust/01-06-2021_DJI_0030_6_2.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9381
+/content/data/defect_supervised/vari-grip/train/rust/01-06-2021_DJI_0146_40_6.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9379
+/content/data/defect_supervised/vari-grip/train/rust/01-06-2021_DJI_0162_46_0.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9321
+/content/data/defect_supervised/vari-grip/train/rust/01-06-2021_DJI_0162_46_7.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.8499
+/content/data/defect_supervised/vari-grip/train/rust/02-06-2021_DJI_0359_261_1.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9164
+/content/data/defect_supervised/vari-grip/train/rust/02-06-2021_DJI_0359_261_6.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9338
+/content/data/defect_supervised/vari-grip/train/rust/08-06-2021_DJI_0385_421_1.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9140
+/content/data/defect_supervised/vari-grip/train/rust/08-06-2021_DJI_0385_421_8.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9159
+/content/data/defect_supervised/vari-grip/train/rust/08-06-2021_DJI_0385_422_8.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9276
+/content/data/defect_supervised/vari-grip/train/rust/09-06-2021_DJI_0466_568_4.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9563
+/content/data/defect_supervised/vari-grip/train/rust/09-06-2021_DJI_0467_570_2.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9349
+/content/data/defect_supervised/vari-grip/train/rust/09-06-2021_DJI_0467_570_8.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.8972
+/content/data/defect_supervised/vari-grip/train/rust/10-06-2021_DJI_0018_611.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9419
+/content/data/defect_supervised/vari-grip/train/rust/10-06-2021_DJI_0018_611_4.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9356
+/content/data/defect_supervised/vari-grip/train/rust/10-06-2021_DJI_0019_613_7.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9419
+/content/data/defect_supervised/vari-grip/train/rust/10-06-2021_DJI_0019_613_8.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9473
+/content/data/defect_supervised/vari-grip/train/rust/11-06-2021_DJI_0479_11_1.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9103
+/content/data/defect_supervised/vari-grip/train/rust/11-06-2021_DJI_0479_11_2.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9269
+/content/data/defect_supervised/vari-grip/train/rust/11-06-2021_DJI_0479_11_5.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9019
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0029_vari_grip_745_0.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.8618
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0029_vari_grip_745_4.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9359
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0031_vari_grip_747_2.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9738
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0031_vari_grip_747_3.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9443
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0031_vari_grip_747_5.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9461
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0031_vari_grip_748_1.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9374
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0032_vari_grip_750_0.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9037
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0034_vari_grip_751.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9404
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0038_vari_grip_756_1.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9216
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0038_vari_grip_756_6.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9492
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0043_vari_grip_760.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9104
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0047_vari_grip_763_1.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9395
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0047_vari_grip_763_4.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9329
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0047_vari_grip_764_0.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9068
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0047_vari_grip_764_4.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9396
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0065_vari_grip_736.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9019
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0065_vari_grip_736_3.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9348
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0065_vari_grip_736_8.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9304
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0073_vari_grip_738_4.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9346
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0073_vari_grip_738_5.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.8649
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0073_vari_grip_738_7.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.8777
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0113_vari_grip_743.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9163
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0113_vari_grip_743_3.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9050
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0113_vari_grip_743_7.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.9329
+/content/data/defect_supervised/vari-grip/train/rust/Fotos 23-10-2020_DJI_0113_vari_grip_743_8.jpg,vari_grip,vari_grip/rust,vari_grip/rust,0.8925
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 02-12-2020_DJI_0032_amarra_balancim_653.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8613
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 02-12-2020_DJI_0215_amarra_balancim_571.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9008
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 02-12-2020_DJI_0341_amarra_balancim_509.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8950
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 03-12-2020_DJI_0409_amarra_balancim_781.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9250
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 03-12-2020_DJI_0573_amarra_balancim_689.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8732
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 03-12-2020_DJI_0588_amarra_balancim_693.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9156
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 04-12-2020_DJI_0915_amarra_balancim_1006.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9458
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 07-12-2020_DJI_0098_amarra_balancim_1326.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8431
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 07-12-2020_DJI_0148_amarra_balancim_1302.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9157
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 08-12-2020_DJI_0501_amarra_balancim_1599.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9134
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 08-12-2020_DJI_0529_amarra_balancim_1561.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8678
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 09-12-2020_DJI_0164_amarra_balancim_1820.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.5572
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 09-12-2020_DJI_0290_amarra_balancim_1718.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9265
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 11-12-2020_DJI_0210_amarra_balancim_2230.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8155
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 14-12-2020_DJI_0110_amarra_balancim_2699.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8567
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 14-12-2020_DJI_0142_amarra_balancim_2632.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9184
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 14-12-2020_DJI_0320_amarra_balancim_2561.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8973
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 16-11-2020_DJI_0069_amarra_balancim_2863.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8548
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 16-12-2020_DJI_0049_amarra_balancim_3169.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9511
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 16-12-2020_DJI_0254_amarra_balancim_3063.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9378
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 16-12-2020_DJI_0278_amarra_balancim_3086.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.7398
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 16-12-2020_DJI_0671_amarra_balancim_2926.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8749
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 17-11-2020_DJI_0278_amarra_balancim_3199.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9005
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 17-12-2020_DJI_0293_amarra_balancim_3480.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8937
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 18-11-2020_DJI_0008_amarra_balancim_3736.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9401
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 19-10-2020_DJI_0073_amarra_balancim_103.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8125
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 19-11-2020_DJI_0101_amarra_balancim_3848.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9175
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 19-11-2020_DJI_0137_amarra_balancim_3798.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9507
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 20-10-2020_DJI_0075_amarra_balancim_3944.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9301
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 20-11-2020_DJI_0220_amarra_balancim_4208.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9386
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 20-11-2020_DJI_0287_amarra_balancim_4118.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9318
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 20-11-2020_DJI_0288_amarra_balancim_4120.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8967
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 21-10-2020_DJI_0347_amarra_balancim_4486.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8458
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 23-10-2020_DJI_0123_amarra_balancim_4793.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8420
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 23-10-2020_DJI_0204_amarra_balancim_4894.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8635
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 23-11-2020_DJI_0194_amarra_balancim_5073.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8969
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 23-11-2020_DJI_0202_amarra_balancim_4992.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8078
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 24-11-2020_DJI_0053_amarra_balancim_5488.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8991
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 25-11-2020_DJI_0305_amarra_balancim_5556.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8969
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 26-11-2020_DJI_0236_amarra_balancim_5863.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9107
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 26-11-2020_DJI_0335_amarra_balancim_5850.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.8705
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 26-11-2020_DJI_0355_amarra_balancim_5726.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9136
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 26-11-2020_DJI_0451_amarra_balancim_5769.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9627
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 26-11-2020_DJI_0501_amarra_balancim_5792.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9065
+/content/data/defect_supervised/yoke-suspension/train/good/Fotos 27-11-2020_DJI_0087_amarra_balancim_6238.jpg,yoke_suspension,yoke_suspension/good,yoke_suspension/good,0.9573
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0263_77_1.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9385
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0264_80_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9354
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0264_80_4.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9370
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0264_80_8.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.8993
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0354_109_3.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9497
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0386_116_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9480
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0386_117_5.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9070
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0441_126.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9300
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0441_126_1.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9386
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0444_130.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9447
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0446_134_2.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9414
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0446_135_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9584
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0446_135_4.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9535
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0536_154_1.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9308
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0623_173_6.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9486
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0623_173_8.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9270
+/content/data/defect_supervised/yoke-suspension/train/rust/01-06-2021_DJI_0623_174_8.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9321
+/content/data/defect_supervised/yoke-suspension/train/rust/02-06-2021_DJI_0091_201.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9406
+/content/data/defect_supervised/yoke-suspension/train/rust/02-06-2021_DJI_0091_202.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9382
+/content/data/defect_supervised/yoke-suspension/train/rust/02-06-2021_DJI_0091_202_5.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9299
+/content/data/defect_supervised/yoke-suspension/train/rust/02-06-2021_DJI_0241_238_2.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9488
+/content/data/defect_supervised/yoke-suspension/train/rust/02-06-2021_DJI_0241_238_5.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9450
+/content/data/defect_supervised/yoke-suspension/train/rust/02-06-2021_DJI_0241_238_8.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.8947
+/content/data/defect_supervised/yoke-suspension/train/rust/09-06-2021_DJI_0475_584_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9428
+/content/data/defect_supervised/yoke-suspension/train/rust/09-06-2021_DJI_0475_584_4.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9336
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0025_615_1.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9100
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0025_615_6.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9344
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0025_615_7.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9107
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0026_618_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9217
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0026_618_2.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9514
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0026_618_5.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9252
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0026_618_6.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9195
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0122_641_5.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9429
+/content/data/defect_supervised/yoke-suspension/train/rust/10-06-2021_DJI_0122_641_7.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9424
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0115_738.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9656
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0115_738_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9503
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0115_738_8.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9589
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0218_775_1.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9457
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0218_775_5.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9415
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0218_775_6.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9291
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0266_783_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9410
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0266_783_4.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9367
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0266_784_0.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9563
+/content/data/defect_supervised/yoke-suspension/train/rust/15-06-2021_DJI_0266_784_8.jpg,yoke_suspension,yoke_suspension/rust,yoke_suspension/rust,0.9521
