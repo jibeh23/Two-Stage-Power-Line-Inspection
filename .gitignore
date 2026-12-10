@@ -8,3 +8,5 @@ data/
 outputs/runs/*/weights/
 outputs/runs/*/train_batch*.jpg
 outputs/runs/*/val_batch*.jpg
+outputs/runs/smoke*/
+outputs/eval/smoke*
