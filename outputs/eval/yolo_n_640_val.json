@@ -1,0 +1,27 @@
+{
+  "run_name": "yolo_n_640",
+  "split": "val",
+  "map50": 0.8378009371275743,
+  "map": 0.6732346275756431,
+  "mp": 0.887860878329944,
+  "mr": 0.7840165251687568,
+  "per_class_ap50": {
+    "yoke": 0.956959943360154,
+    "yoke suspension": 0.9853231616718799,
+    "spacer": 0.6845399741458976,
+    "stockbridge damper": 0.977737618341764,
+    "lightning rod shackle": 0.8461321873445731,
+    "lightning rod suspension": 1.0,
+    "polymer insulator": 0.9863214530978767,
+    "glass insulator": 0.962136549889484,
+    "tower id plate": 1.0,
+    "vari-grip": 0.9992888241368346,
+    "polymer insulator lower shackle": 0.8363051287403772,
+    "polymer insulator upper shackle": 0.984226539239395,
+    "polymer insulator tower shackle": 1.0,
+    "glass insulator big shackle": 0.3000456594077277,
+    "glass insulator small shackle": 0.35702946555425463,
+    "glass insulator tower shackle": 0.3668283501572523,
+    "spiral damper": 0.9997410760812923
+  }
+}
