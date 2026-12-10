@@ -1,0 +1,6 @@
+model: yolov8s.pt
+imgsz: 640
+epochs: 50
+batch: 16
+seed: 42
+device: 0
